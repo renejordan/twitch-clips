@@ -2042,7 +2042,7 @@
   },
   "source_ranking": {
     "source_url": "https://twitchtracker.com/channels/ranking/german",
-    "checked_at": "2026-11-28T05:01:32.120561+00:00",
+    "checked_at": "2026-11-29T02:41:36.966123+00:00",
     "sources": [
       "trymacs",
       "eliasn97",
@@ -2095,7 +2095,7 @@
       "marco_scm",
       "niklaswilson"
     ],
-    "fetched_at": "2026-11-28T05:01:32.120561+00:00",
+    "fetched_at": "2026-11-29T02:41:36.966123+00:00",
     "result": "fresh"
   },
   "rejected": [

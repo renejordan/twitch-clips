@@ -2042,7 +2042,7 @@
   },
   "source_ranking": {
     "source_url": "https://twitchtracker.com/channels/ranking/german",
-    "checked_at": "2026-12-01T12:20:44.876561+00:00",
+    "checked_at": "2026-12-02T11:06:33.341017+00:00",
     "sources": [
       "trymacs",
       "xrohat",
@@ -2096,7 +2096,7 @@
       "sterzik"
     ],
     "fetched_at": "2026-12-01T12:20:44.876561+00:00",
-    "result": "fresh"
+    "result": "cached_fallback"
   },
   "rejected": [
     {

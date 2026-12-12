@@ -2042,7 +2042,7 @@
   },
   "source_ranking": {
     "source_url": "https://twitchtracker.com/channels/ranking/german",
-    "checked_at": "2026-12-11T09:10:28.494873+00:00",
+    "checked_at": "2026-12-12T02:28:27.552715+00:00",
     "sources": [
       "trymacs",
       "eliasn97",
@@ -2095,7 +2095,7 @@
       "sterzik",
       "phunkroyal"
     ],
-    "fetched_at": "2026-12-11T09:10:28.494873+00:00",
+    "fetched_at": "2026-12-12T02:28:27.552715+00:00",
     "result": "fresh"
   },
   "rejected": [

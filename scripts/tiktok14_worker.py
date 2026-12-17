@@ -151,7 +151,10 @@ class Worker:
             return 'pending'
         if post.get('status') != 'sent':
             return 'unresolved'
-        url = canonical_video(post.get('externalLink'))
+        external_link = post.get('externalLink')
+        if not isinstance(external_link, str):
+            raise ServiceError('unexpected_tiktok_url')
+        url = canonical_video(external_link.split('?', 1)[0].split('#', 1)[0])
         sent_at = parse_timestamp(post['sentAt'])
         if (sent_at < parse_timestamp(attempt['reserved_at']) or
                 sent_at > current+dt.timedelta(minutes=5)):

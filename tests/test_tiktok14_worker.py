@@ -198,7 +198,7 @@ class WorkerTests(unittest.TestCase):
         self.assertEqual(len(self.gateway.sent), 1)
 
     def recovered_post(self):
-        return {**self.gateway.result,'status':'sent','externalLink':URL,
+        return {**self.gateway.result,'status':'sent','externalLink':URL+'?utm_source=buffer',
             'sentAt':'2026-10-16T12:00:02Z','createdAt':'2026-10-16T12:00:01Z',
             'assets':[{'source':self.gateway.sent[0][0],
                 'video':{'title':self.gateway.sent[0][2]}}]}
@@ -211,6 +211,7 @@ class WorkerTests(unittest.TestCase):
         self.gateway.result = post
         self.assertEqual(self.run_one(),'verified_public')
         self.assertEqual(self.store.data['attempts'][0]['buffer_post_id'],POST_ID)
+        self.assertEqual(self.store.data['attempts'][0]['tiktok_url'], URL)
         self.assertEqual(len(self.gateway.sent),1)
         self.assertEqual(self.store.data['queue'],[])
 

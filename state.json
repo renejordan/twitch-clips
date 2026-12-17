@@ -1,6 +1,144 @@
 {
   "version": 1,
-  "queue": [],
+  "queue": [
+    {
+      "clip_id": "43506851",
+      "clip_slug": "ScaryOnerousGoldfishRalpherZ-NUkN5r9-v6luZF9b",
+      "streamer": "noway4u_sir",
+      "source_url": "https://www.twitch.tv/noway4u_sir/clip/ScaryOnerousGoldfishRalpherZ-NUkN5r9-v6luZF9b",
+      "original_title": "he did it",
+      "hook": "he did it",
+      "caption": "he did it\n#gaming #leagueoflegends #twitchclips #noway4u_sir #gamer",
+      "views_at_selection": 234,
+      "original_duration": 30.0,
+      "original_created_at": "2026-12-16T21:41:15Z",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/noway4u_sir-43506851-8f6f510b08a8.mp4",
+      "transcript_subtitles": false,
+      "created_at": "2026-12-17T19:31:00Z",
+      "status": "ready_tiktok14",
+      "delivery_route": "github14",
+      "rights_status": "user_declared_source_list",
+      "video_review_status": "automated_media_evidence_passed",
+      "editing_status": "rendered_9x16_title_only",
+      "subtitle_verified": false,
+      "sha256": "8f6f510b08a804e1617da6cb7842c7a0a965e169b8bc77b11818c85edce80469",
+      "category": "League of Legends",
+      "transcript_sha256": "ed45fe93aa774c0b3dffae0dff5e1abbe58708c8a0027bdfd86c6a18781f22e7",
+      "asr_requires_correction": true,
+      "source_sha256": "b888ba5478657ab3f6a2990fd1f165bf540625adbd76f2206ea64edae12e88de",
+      "media_review": {
+        "version": 3,
+        "decision": "approved",
+        "method": "automated_local_models",
+        "reviewer": "local-model-review-v2",
+        "reviewed_at": "2026-12-17T19:31:00.638955+00:00",
+        "media_sha256": "8f6f510b08a804e1617da6cb7842c7a0a965e169b8bc77b11818c85edce80469",
+        "transcript_sha256": "ed45fe93aa774c0b3dffae0dff5e1abbe58708c8a0027bdfd86c6a18781f22e7",
+        "source_sha256": "b888ba5478657ab3f6a2990fd1f165bf540625adbd76f2206ea64edae12e88de",
+        "evidence_sha256": "c273952fb476e9eea4211706297c93a8ffdba6109f7fc646269657febb261d15",
+        "evidence": {
+          "quality_policy": "ranked_practical_v1",
+          "review_method": "sampled_frames_and_full_decode",
+          "source_sha256": "b888ba5478657ab3f6a2990fd1f165bf540625adbd76f2206ea64edae12e88de",
+          "reviewed_source_sha256": "b888ba5478657ab3f6a2990fd1f165bf540625adbd76f2206ea64edae12e88de",
+          "duration": 30.0,
+          "timestamps": [
+            0.0,
+            14.925,
+            29.85
+          ],
+          "source_frame_hashes": [
+            "57740403c730edb1c2018ce0c4febe2d11abed619c99601267221777edeabc6e",
+            "0e3acf4be356fda97c78f20992f574dd7150c7b79b3e99c86b99a8293f357490",
+            "158a4edf7288bf411740ae931325ffe19419c467f5b5f24ff2a25fce922607a9"
+          ],
+          "headline": "he did it",
+          "source_visual": {
+            "gameplay_visible": true,
+            "complete_payoff": false,
+            "standalone_understandable": false,
+            "safe_for_general_audience": true,
+            "sustained_watchability": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "caption_kind": "game_hud_or_chat_only",
+            "layout_evidence": "A face camera in a corner over gameplay, with a game UI and chat visible, and a cartoon character overlay. No browser or desktop window borders are visible.",
+            "game_name": "League of Legends",
+            "hook_score": 1,
+            "payoff_score": 1,
+            "setup": "No clear setup or payoff visible in the frames provided.",
+            "payoff": "No clear payoff visible in the frames provided.",
+            "payoff_timestamp": 0.0,
+            "browser_chrome": false,
+            "nested_rebroadcast": false,
+            "existing_captions": false,
+            "frame_problem": "none"
+          },
+          "caption_mode": "title_only",
+          "rendered_word_count": 0,
+          "asr_used": false,
+          "primary_model": null,
+          "secondary_model": null,
+          "vision_model": "qwen3-vl-4b-q4km",
+          "transcript_distance": null,
+          "audio_rms": 0.02651182773594689,
+          "clipped_fraction": 0.0,
+          "caption_scan": {
+            "method": "original_overlays_preserved_no_generated_word_subtitles"
+          },
+          "final_visual": {
+            "evidence": "The frames show a composite video layout with a large game screen, a facecam panel, and a cartoon character overlay. The game appears to be a multiplayer online game with a UI that includes player lists and a scoreboard. The facecam panel, ",
+            "event_retained": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "composition_quality": "usable",
+            "caption_quality": "readable_title_only",
+            "composition_usable": true,
+            "legible_subtitles": false,
+            "legible_title": true,
+            "browser_chrome": false,
+            "nested_rebroadcast": false
+          },
+          "final_timestamps": [
+            0.0,
+            14.925,
+            29.85
+          ],
+          "final_frame_hashes": [
+            "bad6c2ea8b0a0714fe4c5e87ca588b249a3c96e92e155d5f42217b72b17dc7b6",
+            "de92c209eb44ec51d2e926ec5438c9583a752ee291ba81296358f8bab0d2b7a2",
+            "22247a749d424c0253ffd2d5344308ae8e60aced3fc4ac8c6a8a9e46331cad6f"
+          ],
+          "decoded_full_video": true,
+          "media_sha256": "8f6f510b08a804e1617da6cb7842c7a0a965e169b8bc77b11818c85edce80469",
+          "transcript_sha256": "ed45fe93aa774c0b3dffae0dff5e1abbe58708c8a0027bdfd86c6a18781f22e7"
+        },
+        "checks": {
+          "clip_selection": {
+            "result": "pass",
+            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
+          },
+          "frame_composition": {
+            "result": "pass",
+            "evidence": "The frames show a composite video layout with a large game screen, a facecam panel, and a cartoon character overlay. The game appears to be a multiplayer online game with a UI that includes player lists and a scoreboard. The facecam panel, "
+          },
+          "caption_rendering": {
+            "result": "pass",
+            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
+          },
+          "audio_track": {
+            "result": "pass",
+            "evidence": "Decoded full audio; RMS 0.0265, clipping fraction 0.00000. No human listening claim."
+          },
+          "gaming_context": {
+            "result": "pass",
+            "evidence": "Actual sampled gameplay and source metadata checked."
+          }
+        }
+      },
+      "review_assets": {
+        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/noway4u_sir-43506851-8f6f510b08a8-review.zip"
+      }
+    }
+  ],
   "attempts": [],
   "last_production": {
     "at": "2026-11-03T13:10:23Z",

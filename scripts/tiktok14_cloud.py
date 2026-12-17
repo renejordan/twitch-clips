@@ -23,6 +23,7 @@ from tiktok14_quality import identities, blocked, review_error,nearby_event,cont
 from tiktok14_media import configure as configure_media
 from tiktok14_services import (BufferGateway, GitHubAPI, GitHubState, NoRedirect,
                                ServiceError, verify_public, ProductionInterrupted,QualityRejected)
+from tiktok14_buffer_quota import RateLimited
 from tiktok14_worker import Worker, counted_events, sources
 from tiktok14_history import compact as compact_history
 from tiktok14_sources import resolve as resolve_sources
@@ -524,6 +525,9 @@ def publish(store,config,github,key,reconcile_only=False):
     state,sha=store.load()
     config,_=resolve_sources(config,state,dt.datetime.now(dt.timezone.utc))
     pending=any(row.get('status')!='verified_public' for row in state['attempts'])
+    cooldown_until = state.get('buffer_cooldown_until')
+    if cooldown_until and dt.datetime.now(dt.timezone.utc) < parse_timestamp(cooldown_until):
+        return 'buffer_quota_cooldown'
     if reconcile_only and not pending:return 'nothing_to_reconcile'
     if pending:
         from tiktok14_worker import reconciliation_due
@@ -565,7 +569,14 @@ def publish(store,config,github,key,reconcile_only=False):
         verify_media(item['video_url'],item.get('sha256'))
     gateway=BufferGateway(key)
     worker=Worker(store,gateway,verify_public)
-    result=worker.run_one(config,None,dt.datetime.now(dt.timezone.utc))
+    try:
+        result=worker.run_one(config,None,dt.datetime.now(dt.timezone.utc))
+    except RateLimited as error:
+        state,sha=store.load()
+        state['buffer_cooldown_until']=stamp(dt.datetime.now(dt.timezone.utc)+dt.timedelta(seconds=error.seconds))
+        store.save(state,sha)
+        print('Buffer pause until '+state['buffer_cooldown_until'])
+        return error.reason
     # One API operation per tick; reconcile on the next scheduled opportunity.
     # Blind minute polling consumed the free plan's monthly request allowance.
     if result=='verified_public':

@@ -74,7 +74,7 @@ class Gateway:
         self.result = {'id':POST_ID,'status':'sending','channelId':CHANNEL_ID,
                        'externalLink':None,'sentAt':None}
 
-    def overview(self, since, until):
+    def overview(self, since, until, *, for_send=True):
         self.window = (since,until)
         return copy.deepcopy(self.snapshot)
 

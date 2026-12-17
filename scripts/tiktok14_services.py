@@ -7,6 +7,8 @@ from urllib.error import HTTPError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
+from tiktok14_buffer_quota import RateLimited, require_publish_quota
+
 BUFFER_URL = 'https://api.buffer.com'
 GITHUB_URL = 'https://api.github.com/repos/renejordan/twitch-clips'
 CHANNEL_ID = '6ad16c0c778b240e2f21aca5'
@@ -36,7 +38,7 @@ class NoRedirect(HTTPRedirectHandler):
         return None
 
 
-def request_json(url, token=None, method='GET', payload=None):
+def request_json(url, token=None, method='GET', payload=None, *, check_publish_quota=False):
     parsed = urlsplit(url)
     github = url.startswith(GITHUB_URL + '/')
     buffer = url == BUFFER_URL
@@ -58,10 +60,16 @@ def request_json(url, token=None, method='GET', payload=None):
         with build_opener(NoRedirect()).open(request, timeout=25) as response:
             if getattr(response,'status',200)==204:
                 return {}
+            if buffer and check_publish_quota:
+                require_publish_quota(response.headers)
             body = response.read(MAX_BYTES+1)
     except HTTPError as error:
+        if buffer and error.code == 429:
+            raise RateLimited.from_headers(error.headers) from None
         service = 'github' if github else 'buffer' if buffer else 'tiktok'
         raise ServiceError(service + '_http_' + str(error.code)) from None
+    except RateLimited:
+        raise
     except Exception:
         raise ServiceError('transport_error') from None
     if len(body) > MAX_BYTES:
@@ -196,15 +204,17 @@ class BufferGateway:
             raise ServiceError('buffer_credential_missing')
         self._key = key
 
-    def graphql(self, query, variables=None):
+    def graphql(self, query, variables=None, *, check_publish_quota=False):
         body = request_json(BUFFER_URL, self._key, 'POST',
-                            {'query':query,'variables':variables or {}})
+                            {'query':query,'variables':variables or {}},
+                            check_publish_quota=check_publish_quota)
         if body.get('errors') or not isinstance(body.get('data'), dict):
             raise ServiceError('buffer_graphql_error')
         return body['data']
 
-    def overview(self, since, until):
-        return self.graphql(OVERVIEW, {'since':since,'until':until})
+    def overview(self, since, until, *, for_send=True):
+        return self.graphql(OVERVIEW, {'since':since,'until':until},
+                            check_publish_quota=for_send)
 
     def post(self, post_id):
         if not re.fullmatch('[a-f0-9]{24}', post_id):

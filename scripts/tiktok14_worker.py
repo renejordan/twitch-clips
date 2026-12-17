@@ -6,6 +6,7 @@ from urllib.parse import urlsplit
 from tiktok14_buffer_check import validate as validate_connection, CheckFailed
 from tiktok14_publish import eligible, parse_timestamp, stamp, LOCAL_ZONE, MAX_PER_DAY
 from tiktok14_services import ServiceError,PostRejected, CHANNEL_ID, canonical_video
+from tiktok14_buffer_quota import RateLimited
 from tiktok14_quality import identities,nearby_event
 
 
@@ -128,7 +129,7 @@ class Worker:
             # media title, with channel and creation-window checks. Never resend.
             overview = self.gateway.overview(stamp(min(history_start(current),
                 parse_timestamp(attempt['reserved_at'])-dt.timedelta(minutes=5))),
-                                              stamp(current+dt.timedelta(days=1)))
+                                              stamp(current+dt.timedelta(days=1)), for_send=False)
             candidates = []
             for post in observed_posts(overview):
                 created = parse_timestamp(post['createdAt'])
@@ -234,6 +235,11 @@ class Worker:
         sha = self.store.save(state,sha)
         # No retry, even when the HTTP response is lost. A later run reconciles.
         try:result = self.gateway.create_post(item['video_url'],item['caption'],title)
+        except RateLimited:
+            # HTTP 429 rejects the mutation before Buffer creates a post.
+            state['attempts'].remove(attempt)
+            self.store.save(state,sha)
+            raise
         except ServiceError as error:
             # Only documented pre-creation failures can release the reservation.
             # Lost responses, unexpected server errors and accepted error posts

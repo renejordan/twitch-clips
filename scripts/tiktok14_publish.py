@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 from tiktok14_quality import review_error
 
 REPO_PREFIX = 'https://github.com/renejordan/twitch-clips/releases/download/tiktok14-'
-MAX_PER_DAY = 15
+MAX_PER_DAY = 4
 MAX_SEND_AGE_HOURS = 71  # Buffer delivery is asynchronous: leave one hour of headroom.
 LOCAL_ZONE = ZoneInfo('Europe/Berlin')
 UTC = dt.timezone.utc
@@ -123,7 +123,7 @@ def selftest():
     assert not can_reserve({'attempts': attempts}, moment)[0]
     for status in ('reserved', 'unknown', 'reported_success_unverified'):
         assert not can_reserve({'attempts': [dict(attempts[0], status=status)]}, moment)[0]
-    print('SELFTEST OK: media review required, 15/24h cap, unresolved-upload stop; NO live upload test')
+    print(f'SELFTEST OK: media review required, {MAX_PER_DAY}/24h cap, unresolved-upload stop; NO live upload test')
 
 
 if __name__ == '__main__':

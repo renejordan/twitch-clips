@@ -11,7 +11,7 @@ import os
 import time
 from zoneinfo import ZoneInfo
 from tiktok14_services import GitHubAPI, ServiceError,request_json,GITHUB_URL
-from tiktok14_publish import parse_timestamp,posting_time
+from tiktok14_publish import MAX_PER_DAY,parse_timestamp,posting_time
 from tiktok14_worker import reconciliation_due
 
 BERLIN=ZoneInfo('Europe/Berlin')
@@ -48,7 +48,7 @@ def plan(state,runs,current):
  moments=[max(parse_timestamp(a['reserved_at']),parse_timestamp(a.get('sent_at',a['reserved_at']))) for a in state['attempts']]
  if any(t>current for t in moments):raise ServiceError('future_clock_attempt')
  local_day=current.astimezone(BERLIN).date()
- if sum((current-t).total_seconds()<86400 or t.astimezone(BERLIN).date()==local_day for t in moments)>=15:return 'daily_limit'
+ if sum((current-t).total_seconds()<86400 or t.astimezone(BERLIN).date()==local_day for t in moments)>=MAX_PER_DAY:return 'daily_limit'
  if not state['queue'] and state.get('last_prepare_hour')==slot:return 'scan_complete'
  return 'dispatch_auto'
 

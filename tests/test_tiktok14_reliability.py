@@ -31,7 +31,7 @@ class ReliabilityTests(unittest.TestCase):
         self.assertFalse(publish.eligible(state['queue'][0],NOW))
 
     def test_user_requested_fifteen_limit_is_explicit(self):
-        self.assertEqual(publish.MAX_PER_DAY,15)
+        self.assertEqual(publish.MAX_PER_DAY,4)
 
     def test_independent_route_counts_other_visible_posts(self):
         state,config,_,overview=fixture()

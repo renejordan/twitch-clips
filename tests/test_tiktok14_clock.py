@@ -56,7 +56,7 @@ class ClockTests(unittest.TestCase):
   for status in clock.ACTIVE:self.assertTrue(any('status='+status+'&' in path for path in api.paths))
  def test_spring_forward_preserves_strict_rolling_cap(self):
   state={'queue':[],'attempts':[]}
-  for hour in range(9,24):
+  for hour in (9, 13, 16, 19):
    local=dt.datetime(2027,3,27,hour,tzinfo=clock.BERLIN)
    state['attempts'].append({'status':'verified_public','reserved_at':local.astimezone(dt.timezone.utc).isoformat()})
   current=dt.datetime(2027,3,28,9,tzinfo=clock.BERLIN).astimezone(dt.timezone.utc)
@@ -101,8 +101,8 @@ class ClockTests(unittest.TestCase):
   t=NOW.replace(minute=59,second=50)
   self.assertLessEqual(clock.delay(t),10)
   self.assertLessEqual(clock.delay(NOW),120)
- def test_no_new_dispatch_after_fifteen_durable_sends(self):
+ def test_no_new_dispatch_after_four_durable_sends(self):
   state=fixture()[0]
-  state['attempts']=[{'status':'verified_public','reserved_at':(NOW-dt.timedelta(minutes=i*61+60)).isoformat()} for i in range(15)]
+  state['attempts']=[{'status':'verified_public','reserved_at':(NOW-dt.timedelta(minutes=i*61+60)).isoformat()} for i in range(4)]
   self.assertEqual(clock.plan(state,[],NOW),'daily_limit')
 if __name__=='__main__':unittest.main()

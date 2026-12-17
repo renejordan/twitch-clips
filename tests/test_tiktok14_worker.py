@@ -293,15 +293,15 @@ class WorkerTests(unittest.TestCase):
             with self.assertRaises(ServiceError): self.run_one()
             self.assertEqual(self.gateway.sent, [])
 
-    def test_external_posts_count_toward_fifteen_attempts(self):
+    def test_external_posts_count_toward_four_attempts(self):
         self.external['posts'] = [{'video_id':str(7000000000000000000+i),
-            'at':'2026-10-16T10:00:00Z'} for i in range(15)]
+            'at':'2026-10-16T10:00:00Z'} for i in range(4)]
         self.assertEqual(self.run_one(), 'limit')
         self.assertEqual(self.gateway.sent, [])
 
     def test_external_deduplication_and_calendar_midnight_rolling_limit(self):
         self.external['posts'] = [{'video_id':str(7000000000000000000+i),
-            'at':'2026-10-15T21:59:00Z'} for i in range(13)]
+            'at':'2026-10-15T21:59:00Z'} for i in range(3)]
         self.external['posts'].append(copy.deepcopy(self.external['posts'][0]))
         self.assertEqual(self.run_one(), 'pending')
 

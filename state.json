@@ -145,6 +145,15 @@
       "status": "quality_rejected",
       "created_at": "2026-12-18T15:45:10Z",
       "reason": "qa_visual_gameplay_visible"
+    },
+    {
+      "clip_id": "1571167500",
+      "clip_slug": "IncredulousOddSowBIRB-4El0LyiWI2APDgq_",
+      "streamer": "marli",
+      "source_url": "https://www.twitch.tv/marli/clip/IncredulousOddSowBIRB-4El0LyiWI2APDgq_",
+      "status": "quality_rejected",
+      "created_at": "2026-12-18T21:54:45Z",
+      "reason": "qa_visual_gameplay_visible"
     }
   ],
   "last_commissioning_hour": "2026-10-18T11",

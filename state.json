@@ -164,12 +164,13 @@
       "streamer": "naguura",
       "sha256": "2a237cef952ebab907f76b6d420b2eb11457ecd4d6d4c0cfc5862f0200375d67",
       "source_sha256": "a0f76cad49151ce20b9caf2b90f593ce94d5dce74b0babe35fd48264f7448fdb",
-      "status": "reserved",
+      "status": "pending",
       "asset_title": "tiktok14-3602656489-2a237cef952e.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/naguura-3602656489-2a237cef952e.mp4",
       "clip_slug": "AggressiveSingleSpindleTriHard-5OssnpmGyGCTt7M_",
       "original_created_at": "2026-12-18T11:34:56Z",
-      "source_deadline": "2026-12-21T11:34:56Z"
+      "source_deadline": "2026-12-21T11:34:56Z",
+      "buffer_post_id": "6b255735a03edf1240c34f5c"
     }
   ],
   "last_production": {

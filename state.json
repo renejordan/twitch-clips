@@ -52,7 +52,7 @@
   },
   "source_ranking": {
     "source_url": "https://twitchtracker.com/channels/ranking/german",
-    "checked_at": "2026-12-17T02:53:04.659268+00:00",
+    "checked_at": "2026-12-18T15:45:10.830010+00:00",
     "sources": [
       "trymacs",
       "eliasn97",
@@ -106,7 +106,7 @@
       "mastertay"
     ],
     "fetched_at": "2026-12-17T02:53:04.659268+00:00",
-    "result": "fresh"
+    "result": "cached_fallback"
   },
   "rejected": [
     {

@@ -160,27 +160,28 @@
     }
   ],
   "last_production": {
-    "at": "2026-12-17T19:31:00Z",
+    "at": "2026-12-18T15:45:10Z",
     "result": "ready",
     "counts": {
       "listing_requested": 100,
       "listing_ok": 100,
-      "listing_duration_prefilter": 72,
-      "listing_age_prefilter": 675,
-      "discovered": 1045,
-      "metadata_requested": 1045,
-      "gaming_category_not_verified": 776,
-      "qualified_metadata": 230,
-      "title_too_short": 39,
+      "listing_duration_prefilter": 60,
+      "listing_age_prefilter": 690,
+      "discovered": 916,
+      "metadata_requested": 914,
+      "gaming_category_not_verified": 714,
+      "qualified_metadata": 171,
+      "duplicate_source_event": 1,
+      "title_too_short": 29,
       "download_attempted": 2,
       "render_attempted": 2,
       "qa_visual_gameplay_visible": 1,
       "render_ok": 1
     },
     "candidate": {
-      "clip_id": "43506851",
-      "clip_slug": "ScaryOnerousGoldfishRalpherZ-NUkN5r9-v6luZF9b",
-      "streamer": "noway4u_sir"
+      "clip_id": "3602656489",
+      "clip_slug": "AggressiveSingleSpindleTriHard-5OssnpmGyGCTt7M_",
+      "streamer": "naguura"
     }
   },
   "prepare_scans": {
@@ -274,7 +275,7 @@
       "reason": "unsupported_title_glyph"
     }
   ],
-  "last_prepare_hour": "2026-12-17T19",
+  "last_prepare_hour": "2026-12-18T15",
   "last_prefetch_hour": "2026-11-03T13",
   "archived_verified_count": 243,
   "used_ids": [

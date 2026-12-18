@@ -1,144 +1,6 @@
 {
   "version": 1,
-  "queue": [
-    {
-      "clip_id": "3602656489",
-      "clip_slug": "AggressiveSingleSpindleTriHard-5OssnpmGyGCTt7M_",
-      "streamer": "naguura",
-      "source_url": "https://www.twitch.tv/naguura/clip/AggressiveSingleSpindleTriHard-5OssnpmGyGCTt7M_",
-      "original_title": "dialect",
-      "hook": "dialect",
-      "caption": "dialect\n#gaming #wow #twitchclips #naguura #gamer",
-      "views_at_selection": 294,
-      "original_duration": 51.0,
-      "original_created_at": "2026-12-18T11:34:56Z",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/naguura-3602656489-2a237cef952e.mp4",
-      "transcript_subtitles": false,
-      "created_at": "2026-12-18T15:45:10Z",
-      "status": "ready_tiktok14",
-      "delivery_route": "github14",
-      "rights_status": "user_declared_source_list",
-      "video_review_status": "automated_media_evidence_passed",
-      "editing_status": "rendered_9x16_title_only",
-      "subtitle_verified": false,
-      "sha256": "2a237cef952ebab907f76b6d420b2eb11457ecd4d6d4c0cfc5862f0200375d67",
-      "category": "World of Warcraft",
-      "transcript_sha256": "c92cb1f5dd847f90b0e09e7c520d1ced2883761cf2d657e63769bd849d25b3b8",
-      "asr_requires_correction": true,
-      "source_sha256": "a0f76cad49151ce20b9caf2b90f593ce94d5dce74b0babe35fd48264f7448fdb",
-      "media_review": {
-        "version": 3,
-        "decision": "approved",
-        "method": "automated_local_models",
-        "reviewer": "local-model-review-v2",
-        "reviewed_at": "2026-12-18T15:45:10.830010+00:00",
-        "media_sha256": "2a237cef952ebab907f76b6d420b2eb11457ecd4d6d4c0cfc5862f0200375d67",
-        "transcript_sha256": "c92cb1f5dd847f90b0e09e7c520d1ced2883761cf2d657e63769bd849d25b3b8",
-        "source_sha256": "a0f76cad49151ce20b9caf2b90f593ce94d5dce74b0babe35fd48264f7448fdb",
-        "evidence_sha256": "76dc7d1374956f733e16cce60b692c562f13e4a9cdfaf616bea8e9155bd6367d",
-        "evidence": {
-          "quality_policy": "ranked_practical_v1",
-          "review_method": "sampled_frames_and_full_decode",
-          "source_sha256": "a0f76cad49151ce20b9caf2b90f593ce94d5dce74b0babe35fd48264f7448fdb",
-          "reviewed_source_sha256": "a0f76cad49151ce20b9caf2b90f593ce94d5dce74b0babe35fd48264f7448fdb",
-          "duration": 51.066667,
-          "timestamps": [
-            0.0,
-            25.458,
-            50.917
-          ],
-          "source_frame_hashes": [
-            "8bf586107c5fee8328a0e15c232301864391e714b21438ea708a4e8413e3aa40",
-            "3f174f0a11c5851da2573903e5a2a308a7872d033d7699bf87161c5614c13291",
-            "f9cbd00af587bc3e2f978d1927050370f9b0892c38269ac3231a72998610efaa"
-          ],
-          "headline": "dialect",
-          "source_visual": {
-            "gameplay_visible": true,
-            "complete_payoff": false,
-            "standalone_understandable": false,
-            "safe_for_general_audience": true,
-            "sustained_watchability": false,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "caption_kind": "game_hud_or_chat_only",
-            "layout_evidence": "Face camera in corner over gameplay with game UI visible, including inventory bar, character health bar, and minimap. No browser or desktop window borders visible.",
-            "game_name": "World of Warcraft",
-            "hook_score": 1,
-            "payoff_score": 1,
-            "setup": "Player is in a dungeon with a large enemy, no clear action or outcome visible.",
-            "payoff": "No visible outcome or payoff from actions taken in the frames provided. No win or loss indicated. No clear reaction or event outcome visible in the frames provided. No clear payoff or outcome visible in the frames. No in",
-            "payoff_timestamp": 0.0,
-            "browser_chrome": false,
-            "nested_rebroadcast": false,
-            "existing_captions": false,
-            "frame_problem": "none"
-          },
-          "caption_mode": "title_only",
-          "rendered_word_count": 0,
-          "asr_used": false,
-          "primary_model": null,
-          "secondary_model": null,
-          "vision_model": "qwen3-vl-4b-q4km",
-          "transcript_distance": null,
-          "audio_rms": 0.03391049595724664,
-          "clipped_fraction": 0.0,
-          "caption_scan": {
-            "method": "original_overlays_preserved_no_generated_word_subtitles"
-          },
-          "final_visual": {
-            "evidence": "The frame at 0.00 seconds shows a Minecraft game scene with a large, glowing blue creature in the center, surrounded by a dark, stone-walled dungeon. The player's character is visible in the bottom left corner, holding a weapon. The top of ",
-            "event_retained": true,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "composition_quality": "usable",
-            "caption_quality": "readable_title_only",
-            "composition_usable": true,
-            "legible_subtitles": false,
-            "legible_title": true,
-            "browser_chrome": false,
-            "nested_rebroadcast": false
-          },
-          "final_timestamps": [
-            0.0,
-            25.458,
-            50.917
-          ],
-          "final_frame_hashes": [
-            "bb0354205fadf8ce83317776a5df1fd675f5a647ee718e52bbfd6f3b50ce763a",
-            "346651b4bbca966efe558ac4ee63ae57b55f59c7f807542ec9549e56ffb9665c",
-            "f1ffa9109d3d7ee79fd2334168139fec624d384d082fa3c3132ec136d9e0a12d"
-          ],
-          "decoded_full_video": true,
-          "media_sha256": "2a237cef952ebab907f76b6d420b2eb11457ecd4d6d4c0cfc5862f0200375d67",
-          "transcript_sha256": "c92cb1f5dd847f90b0e09e7c520d1ced2883761cf2d657e63769bd849d25b3b8"
-        },
-        "checks": {
-          "clip_selection": {
-            "result": "pass",
-            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
-          },
-          "frame_composition": {
-            "result": "pass",
-            "evidence": "The frame at 0.00 seconds shows a Minecraft game scene with a large, glowing blue creature in the center, surrounded by a dark, stone-walled dungeon. The player's character is visible in the bottom left corner, holding a weapon. The top of "
-          },
-          "caption_rendering": {
-            "result": "pass",
-            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
-          },
-          "audio_track": {
-            "result": "pass",
-            "evidence": "Decoded full audio; RMS 0.0339, clipping fraction 0.00000. No human listening claim."
-          },
-          "gaming_context": {
-            "result": "pass",
-            "evidence": "Actual sampled gameplay and source metadata checked."
-          }
-        }
-      },
-      "review_assets": {
-        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/naguura-3602656489-2a237cef952e-review.zip"
-      }
-    }
-  ],
+  "queue": [],
   "attempts": [
     {
       "clip_id": "43506851",
@@ -164,14 +26,17 @@
       "streamer": "naguura",
       "sha256": "2a237cef952ebab907f76b6d420b2eb11457ecd4d6d4c0cfc5862f0200375d67",
       "source_sha256": "a0f76cad49151ce20b9caf2b90f593ce94d5dce74b0babe35fd48264f7448fdb",
-      "status": "pending",
+      "status": "verified_public",
       "asset_title": "tiktok14-3602656489-2a237cef952e.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/naguura-3602656489-2a237cef952e.mp4",
       "clip_slug": "AggressiveSingleSpindleTriHard-5OssnpmGyGCTt7M_",
       "original_created_at": "2026-12-18T11:34:56Z",
       "source_deadline": "2026-12-21T11:34:56Z",
       "buffer_post_id": "6b255735a03edf1240c34f5c",
-      "last_reconcile_at": "2026-12-18T15:58:06Z"
+      "last_reconcile_at": "2026-12-18T15:58:06Z",
+      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7720673046297840929",
+      "sent_at": "2026-12-18T15:56:12Z",
+      "verified_at": "2026-12-18T15:58:07Z"
     }
   ],
   "last_production": {

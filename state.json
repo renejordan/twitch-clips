@@ -157,6 +157,19 @@
       "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7720359727749696801",
       "sent_at": "2026-12-17T19:40:15Z",
       "verified_at": "2026-12-17T19:41:46Z"
+    },
+    {
+      "clip_id": "3602656489",
+      "reserved_at": "2026-12-18T15:54:27Z",
+      "streamer": "naguura",
+      "sha256": "2a237cef952ebab907f76b6d420b2eb11457ecd4d6d4c0cfc5862f0200375d67",
+      "source_sha256": "a0f76cad49151ce20b9caf2b90f593ce94d5dce74b0babe35fd48264f7448fdb",
+      "status": "reserved",
+      "asset_title": "tiktok14-3602656489-2a237cef952e.mp4",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/naguura-3602656489-2a237cef952e.mp4",
+      "clip_slug": "AggressiveSingleSpindleTriHard-5OssnpmGyGCTt7M_",
+      "original_created_at": "2026-12-18T11:34:56Z",
+      "source_deadline": "2026-12-21T11:34:56Z"
     }
   ],
   "last_production": {

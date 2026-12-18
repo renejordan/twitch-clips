@@ -117,6 +117,15 @@
       "status": "quality_rejected",
       "created_at": "2026-12-17T19:31:00Z",
       "reason": "qa_visual_gameplay_visible"
+    },
+    {
+      "clip_id": "250086279",
+      "clip_slug": "GentleSparklingYakinikuTheTarFu-0yXeL_wDfR7h1m-g",
+      "streamer": "naguura",
+      "source_url": "https://www.twitch.tv/naguura/clip/GentleSparklingYakinikuTheTarFu-0yXeL_wDfR7h1m-g",
+      "status": "quality_rejected",
+      "created_at": "2026-12-18T15:45:10Z",
+      "reason": "qa_visual_gameplay_visible"
     }
   ],
   "last_commissioning_hour": "2026-10-18T11",

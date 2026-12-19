@@ -175,6 +175,19 @@
       "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7720673046297840929",
       "sent_at": "2026-12-18T15:56:12Z",
       "verified_at": "2026-12-18T15:58:07Z"
+    },
+    {
+      "clip_id": "2168757951",
+      "reserved_at": "2026-12-19T15:07:59Z",
+      "streamer": "letshugotv",
+      "sha256": "8cd26896f0fc7423324822ad682d708f16646c0e40e0601f677466fad1c86b96",
+      "source_sha256": "4e8a3716684b91f9fa3e3c62a33600226e0325db8746c4f8f42c89b70d8846e4",
+      "status": "reserved",
+      "asset_title": "tiktok14-2168757951-8cd26896f0fc.mp4",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/letshugotv-2168757951-8cd26896f0fc.mp4",
+      "clip_slug": "IntelligentLazyFishPMSTwin-scXm75gbuyFYz6Vc",
+      "original_created_at": "2026-12-18T17:22:04Z",
+      "source_deadline": "2026-12-21T17:22:04Z"
     }
   ],
   "last_production": {

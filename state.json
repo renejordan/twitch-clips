@@ -199,6 +199,15 @@
       "status": "quality_rejected",
       "created_at": "2026-12-19T14:58:40Z",
       "reason": "qa_duration_invalid"
+    },
+    {
+      "clip_id": "3885590117",
+      "clip_slug": "SpikyKnottyGarlicBlargNaut-I3Xn4CmUtS2s9Vtb",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/SpikyKnottyGarlicBlargNaut-I3Xn4CmUtS2s9Vtb",
+      "status": "quality_rejected",
+      "created_at": "2026-12-19T19:06:45Z",
+      "reason": "qa_duration_invalid"
     }
   ],
   "last_commissioning_hour": "2026-10-18T11",

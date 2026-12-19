@@ -1,6 +1,144 @@
 {
   "version": 1,
-  "queue": [],
+  "queue": [
+    {
+      "clip_id": "2168757951",
+      "clip_slug": "IntelligentLazyFishPMSTwin-scXm75gbuyFYz6Vc",
+      "streamer": "letshugotv",
+      "source_url": "https://www.twitch.tv/letshugotv/clip/IntelligentLazyFishPMSTwin-scXm75gbuyFYz6Vc",
+      "original_title": "QOQSIK",
+      "hook": "QOQSIK",
+      "caption": "QOQSIK\n#gaming #fortnite #twitchclips #letshugotv #gamer",
+      "views_at_selection": 703,
+      "original_duration": 23.0,
+      "original_created_at": "2026-12-18T17:22:04Z",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/letshugotv-2168757951-8cd26896f0fc.mp4",
+      "transcript_subtitles": false,
+      "created_at": "2026-12-19T14:58:40Z",
+      "status": "ready_tiktok14",
+      "delivery_route": "github14",
+      "rights_status": "user_declared_source_list",
+      "video_review_status": "automated_media_evidence_passed",
+      "editing_status": "rendered_9x16_title_only",
+      "subtitle_verified": false,
+      "sha256": "8cd26896f0fc7423324822ad682d708f16646c0e40e0601f677466fad1c86b96",
+      "category": "Fortnite",
+      "transcript_sha256": "31518acdc54aa146ff1a9c4e0a71cef18fadf27300eb40e6ecc1247635981080",
+      "asr_requires_correction": true,
+      "source_sha256": "4e8a3716684b91f9fa3e3c62a33600226e0325db8746c4f8f42c89b70d8846e4",
+      "media_review": {
+        "version": 3,
+        "decision": "approved",
+        "method": "automated_local_models",
+        "reviewer": "local-model-review-v2",
+        "reviewed_at": "2026-12-19T14:58:40.588276+00:00",
+        "media_sha256": "8cd26896f0fc7423324822ad682d708f16646c0e40e0601f677466fad1c86b96",
+        "transcript_sha256": "31518acdc54aa146ff1a9c4e0a71cef18fadf27300eb40e6ecc1247635981080",
+        "source_sha256": "4e8a3716684b91f9fa3e3c62a33600226e0325db8746c4f8f42c89b70d8846e4",
+        "evidence_sha256": "0465f707748175dc3323d315082b86d70af97c96681a4cf40d2d8c7f9a323569",
+        "evidence": {
+          "quality_policy": "ranked_practical_v1",
+          "review_method": "sampled_frames_and_full_decode",
+          "source_sha256": "4e8a3716684b91f9fa3e3c62a33600226e0325db8746c4f8f42c89b70d8846e4",
+          "reviewed_source_sha256": "4e8a3716684b91f9fa3e3c62a33600226e0325db8746c4f8f42c89b70d8846e4",
+          "duration": 23.146,
+          "timestamps": [
+            0.0,
+            11.498,
+            22.996
+          ],
+          "source_frame_hashes": [
+            "d8de4a25adee3c0eb8ed3b148c2b5b910b1781f866456722a6fdd7c2867564b5",
+            "8a29d4c4d78cb0afbea2410d3f0e91ffdaaafa11ae34dd17383c78922541658c",
+            "9f89da43d4ffff98791e7b3e9f1013f011ef0c1ce723213526b0262e47409486"
+          ],
+          "headline": "QOQSIK",
+          "source_visual": {
+            "gameplay_visible": true,
+            "complete_payoff": false,
+            "standalone_understandable": false,
+            "safe_for_general_audience": true,
+            "sustained_watchability": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "caption_kind": "game_hud_or_chat_only",
+            "layout_evidence": "Face camera in corner over gameplay with chat and game UI visible, including character models and inventory buttons.",
+            "game_name": "Battle Royale",
+            "hook_score": 1,
+            "payoff_score": 1,
+            "setup": "No clear setup or payoff visible in frames.",
+            "payoff": "No clear payoff visible in frames.",
+            "payoff_timestamp": 0.0,
+            "browser_chrome": false,
+            "nested_rebroadcast": false,
+            "existing_captions": false,
+            "frame_problem": "none"
+          },
+          "caption_mode": "title_only",
+          "rendered_word_count": 0,
+          "asr_used": false,
+          "primary_model": null,
+          "secondary_model": null,
+          "vision_model": "qwen3-vl-4b-q4km",
+          "transcript_distance": null,
+          "audio_rms": 0.059779433503976895,
+          "clipped_fraction": 0.0,
+          "caption_scan": {
+            "method": "original_overlays_preserved_no_generated_word_subtitles"
+          },
+          "final_visual": {
+            "evidence": "The frame at 0.00 seconds shows a top-center text overlay 'QOQSIK' in a clear, legible font, positioned above a split-screen layout. The left side contains a live streamer's facecam, while the right side displays a Minecraft-style game with",
+            "event_retained": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "composition_quality": "usable",
+            "caption_quality": "readable_title_only",
+            "composition_usable": true,
+            "legible_subtitles": false,
+            "legible_title": true,
+            "browser_chrome": false,
+            "nested_rebroadcast": false
+          },
+          "final_timestamps": [
+            0.0,
+            11.498,
+            22.996
+          ],
+          "final_frame_hashes": [
+            "7bfdf10213d7afd38203ef640923aa0e8129a971acacb4d9a5955670853ac33f",
+            "27df88b433606369bdf77ae067047eaf5b6ae481f70691f764be5285a3750d70",
+            "2d258959ce3df03e4dbc79166af311e586c78243eed9b30351c1276353b9238a"
+          ],
+          "decoded_full_video": true,
+          "media_sha256": "8cd26896f0fc7423324822ad682d708f16646c0e40e0601f677466fad1c86b96",
+          "transcript_sha256": "31518acdc54aa146ff1a9c4e0a71cef18fadf27300eb40e6ecc1247635981080"
+        },
+        "checks": {
+          "clip_selection": {
+            "result": "pass",
+            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
+          },
+          "frame_composition": {
+            "result": "pass",
+            "evidence": "The frame at 0.00 seconds shows a top-center text overlay 'QOQSIK' in a clear, legible font, positioned above a split-screen layout. The left side contains a live streamer's facecam, while the right side displays a Minecraft-style game with"
+          },
+          "caption_rendering": {
+            "result": "pass",
+            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
+          },
+          "audio_track": {
+            "result": "pass",
+            "evidence": "Decoded full audio; RMS 0.0598, clipping fraction 0.00000. No human listening claim."
+          },
+          "gaming_context": {
+            "result": "pass",
+            "evidence": "Actual sampled gameplay and source metadata checked."
+          }
+        }
+      },
+      "review_assets": {
+        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/letshugotv-2168757951-8cd26896f0fc-review.zip"
+      }
+    }
+  ],
   "attempts": [
     {
       "clip_id": "43506851",

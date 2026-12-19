@@ -1,144 +1,6 @@
 {
   "version": 1,
-  "queue": [
-    {
-      "clip_id": "747493926",
-      "clip_slug": "MiniaturePowerfulCucumberBlargNaut-dYLOP1juKw4Wd1A2",
-      "streamer": "letshugotv",
-      "source_url": "https://www.twitch.tv/letshugotv/clip/MiniaturePowerfulCucumberBlargNaut-dYLOP1juKw4Wd1A2",
-      "original_title": "5er kill",
-      "hook": "5er kill",
-      "caption": "5er kill\n#gaming #fortnite #twitchclips #letshugotv #gamer",
-      "views_at_selection": 391,
-      "original_duration": 30.0,
-      "original_created_at": "2026-12-18T21:00:26Z",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/letshugotv-747493926-7af2cd8c9f47.mp4",
-      "transcript_subtitles": false,
-      "created_at": "2026-12-19T19:06:45Z",
-      "status": "ready_tiktok14",
-      "delivery_route": "github14",
-      "rights_status": "user_declared_source_list",
-      "video_review_status": "automated_media_evidence_passed",
-      "editing_status": "rendered_9x16_title_only",
-      "subtitle_verified": false,
-      "sha256": "7af2cd8c9f476628b135d6e4b40adcd6516667df9755a06a3f022a717e21c507",
-      "category": "Fortnite",
-      "transcript_sha256": "7391df495a4ec55653d83af0eb081c8faec38a474b6d4d71ea7dd928570a1344",
-      "asr_requires_correction": true,
-      "source_sha256": "8303f0e7b2c65ca192e4db478dcd6e3ce2c41fd9e262cf553969e2400da76c02",
-      "media_review": {
-        "version": 3,
-        "decision": "approved",
-        "method": "automated_local_models",
-        "reviewer": "local-model-review-v2",
-        "reviewed_at": "2026-12-19T19:06:45.770171+00:00",
-        "media_sha256": "7af2cd8c9f476628b135d6e4b40adcd6516667df9755a06a3f022a717e21c507",
-        "transcript_sha256": "7391df495a4ec55653d83af0eb081c8faec38a474b6d4d71ea7dd928570a1344",
-        "source_sha256": "8303f0e7b2c65ca192e4db478dcd6e3ce2c41fd9e262cf553969e2400da76c02",
-        "evidence_sha256": "329906cd0432cde2ec8df0e192fdd4020043faac664e95c5570aab54ba6b8b26",
-        "evidence": {
-          "quality_policy": "ranked_practical_v1",
-          "review_method": "sampled_frames_and_full_decode",
-          "source_sha256": "8303f0e7b2c65ca192e4db478dcd6e3ce2c41fd9e262cf553969e2400da76c02",
-          "reviewed_source_sha256": "8303f0e7b2c65ca192e4db478dcd6e3ce2c41fd9e262cf553969e2400da76c02",
-          "duration": 30.016,
-          "timestamps": [
-            0.0,
-            14.933,
-            29.866
-          ],
-          "source_frame_hashes": [
-            "ccd2221575f52a878c324acc8425ea63145c8289e9847bdfe1c0dd82bf50f8f1",
-            "3d12cb56fc09a01bb7b780d8142889165e08206deba57d9b47c5876e0466d5b9",
-            "62762128e7d802a831d803f03d15f396cc4553d294de5a6a70dbadb3ab9e307a"
-          ],
-          "headline": "5er kill",
-          "source_visual": {
-            "gameplay_visible": true,
-            "complete_payoff": false,
-            "standalone_understandable": false,
-            "safe_for_general_audience": true,
-            "sustained_watchability": false,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "caption_kind": "game_hud_or_chat_only",
-            "layout_evidence": "Top-left corner shows a face camera with a streamer, while the rest of the screen is gameplay with HUD elements like health, ammo, map, and chat. The face camera is not a video player or browser window.",
-            "game_name": "Fortnite",
-            "hook_score": 1,
-            "payoff_score": 1,
-            "setup": "Player is in a snowy area with a weapon, no clear action or outcome visible.",
-            "payoff": "No visible outcome or payoff from actions taken in the frames provided. No clear win or loss, no reaction or event conclusion visible in the frames given. No clear payoff or outcome from the actions taken in the frames. ",
-            "payoff_timestamp": 0.0,
-            "browser_chrome": false,
-            "nested_rebroadcast": false,
-            "existing_captions": false,
-            "frame_problem": "none"
-          },
-          "caption_mode": "title_only",
-          "rendered_word_count": 0,
-          "asr_used": false,
-          "primary_model": null,
-          "secondary_model": null,
-          "vision_model": "qwen3-vl-4b-q4km",
-          "transcript_distance": null,
-          "audio_rms": 0.09462766604284954,
-          "clipped_fraction": 2.2904450959488274e-05,
-          "caption_scan": {
-            "method": "original_overlays_preserved_no_generated_word_subtitles"
-          },
-          "final_visual": {
-            "evidence": "The frame at 0.00 seconds shows a top-down view of a snowy landscape in a game, with a weapon visible in the player's hands. The top of the screen displays the text '5er kill' as a title. The game's HUD is visible, including the minimap, a ",
-            "event_retained": true,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "composition_quality": "usable",
-            "caption_quality": "readable_title_only",
-            "composition_usable": true,
-            "legible_subtitles": false,
-            "legible_title": true,
-            "browser_chrome": false,
-            "nested_rebroadcast": false
-          },
-          "final_timestamps": [
-            0.0,
-            14.933,
-            29.866
-          ],
-          "final_frame_hashes": [
-            "2ebb7709bd23b391e4d4a8ed720a2f3f63cb7a7f2249173dfe22b235de6d7808",
-            "1844e170fa6cbaf8d916feb2d71965cf38ec3f39d9bf4b079fc25744d2e62deb",
-            "e05c685aed441829a8d6f84a8362339d60e70c73c2b67a2bdb72379b47970098"
-          ],
-          "decoded_full_video": true,
-          "media_sha256": "7af2cd8c9f476628b135d6e4b40adcd6516667df9755a06a3f022a717e21c507",
-          "transcript_sha256": "7391df495a4ec55653d83af0eb081c8faec38a474b6d4d71ea7dd928570a1344"
-        },
-        "checks": {
-          "clip_selection": {
-            "result": "pass",
-            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
-          },
-          "frame_composition": {
-            "result": "pass",
-            "evidence": "The frame at 0.00 seconds shows a top-down view of a snowy landscape in a game, with a weapon visible in the player's hands. The top of the screen displays the text '5er kill' as a title. The game's HUD is visible, including the minimap, a "
-          },
-          "caption_rendering": {
-            "result": "pass",
-            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
-          },
-          "audio_track": {
-            "result": "pass",
-            "evidence": "Decoded full audio; RMS 0.0946, clipping fraction 0.00002. No human listening claim."
-          },
-          "gaming_context": {
-            "result": "pass",
-            "evidence": "Actual sampled gameplay and source metadata checked."
-          }
-        }
-      },
-      "review_assets": {
-        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/letshugotv-747493926-7af2cd8c9f47-review.zip"
-      }
-    }
-  ],
+  "queue": [],
   "attempts": [
     {
       "clip_id": "43506851",
@@ -200,14 +62,17 @@
       "streamer": "letshugotv",
       "sha256": "7af2cd8c9f476628b135d6e4b40adcd6516667df9755a06a3f022a717e21c507",
       "source_sha256": "8303f0e7b2c65ca192e4db478dcd6e3ce2c41fd9e262cf553969e2400da76c02",
-      "status": "pending",
+      "status": "verified_public",
       "asset_title": "tiktok14-747493926-7af2cd8c9f47.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/letshugotv-747493926-7af2cd8c9f47.mp4",
       "clip_slug": "MiniaturePowerfulCucumberBlargNaut-dYLOP1juKw4Wd1A2",
       "original_created_at": "2026-12-18T21:00:26Z",
       "source_deadline": "2026-12-21T21:00:26Z",
       "buffer_post_id": "6b26d7ea8853afb10be00d3e",
-      "last_reconcile_at": "2026-12-19T19:22:23Z"
+      "last_reconcile_at": "2026-12-19T19:22:23Z",
+      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7721096069223894311",
+      "sent_at": "2026-12-19T19:17:37Z",
+      "verified_at": "2026-12-19T19:22:24Z"
     }
   ],
   "last_production": {

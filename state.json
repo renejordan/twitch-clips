@@ -193,6 +193,19 @@
       "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7721032182390607137",
       "sent_at": "2026-12-19T15:09:46Z",
       "verified_at": "2026-12-19T15:13:27Z"
+    },
+    {
+      "clip_id": "747493926",
+      "reserved_at": "2026-12-19T19:15:51Z",
+      "streamer": "letshugotv",
+      "sha256": "7af2cd8c9f476628b135d6e4b40adcd6516667df9755a06a3f022a717e21c507",
+      "source_sha256": "8303f0e7b2c65ca192e4db478dcd6e3ce2c41fd9e262cf553969e2400da76c02",
+      "status": "reserved",
+      "asset_title": "tiktok14-747493926-7af2cd8c9f47.mp4",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/letshugotv-747493926-7af2cd8c9f47.mp4",
+      "clip_slug": "MiniaturePowerfulCucumberBlargNaut-dYLOP1juKw4Wd1A2",
+      "original_created_at": "2026-12-18T21:00:26Z",
+      "source_deadline": "2026-12-21T21:00:26Z"
     }
   ],
   "last_production": {

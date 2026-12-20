@@ -218,12 +218,13 @@
       "streamer": "agurin",
       "sha256": "d788dfe49fb95453286912cae1cbbaaa88ea9ea59afa9d08fda851bf3a47729c",
       "source_sha256": "9ff3be0cb3b4ef580e0dccd973472f95ec57f8c368648fe2ab1a28b05e0c1e30",
-      "status": "reserved",
+      "status": "pending",
       "asset_title": "tiktok14-4037049132-d788dfe49fb9.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/agurin-4037049132-d788dfe49fb9.mp4",
       "clip_slug": "SpeedyResoluteCheetahGrammarKing-Z4oIdxDEaP_vlnJe",
       "original_created_at": "2026-12-19T23:56:32Z",
-      "source_deadline": "2026-12-22T23:56:32Z"
+      "source_deadline": "2026-12-22T23:56:32Z",
+      "buffer_post_id": "6b27f21bba690c34a1554bde"
     }
   ],
   "last_production": {

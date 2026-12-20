@@ -118,7 +118,7 @@
     }
   },
   "prepare_scans": {
-    "hour": "2026-12-20T15",
+    "hour": "2026-12-20T21",
     "revision": "e42b3fce33915d65c775c05d8f9e90fc7ab54a92",
     "count": 1
   },

@@ -1,6 +1,144 @@
 {
   "version": 1,
-  "queue": [],
+  "queue": [
+    {
+      "clip_id": "4037049132",
+      "clip_slug": "SpeedyResoluteCheetahGrammarKing-Z4oIdxDEaP_vlnJe",
+      "streamer": "agurin",
+      "source_url": "https://www.twitch.tv/agurin/clip/SpeedyResoluteCheetahGrammarKing-Z4oIdxDEaP_vlnJe",
+      "original_title": "tactical look to the left ome44 W ghosting",
+      "hook": "tactical look to the left ome44 W ghosting",
+      "caption": "tactical look to the left ome44 W ghosting\n#gaming #leagueoflegends #twitchclips #agurin #gamer",
+      "views_at_selection": 729,
+      "original_duration": 30.0,
+      "original_created_at": "2026-12-19T23:56:32Z",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/agurin-4037049132-d788dfe49fb9.mp4",
+      "transcript_subtitles": false,
+      "created_at": "2026-12-20T15:14:33Z",
+      "status": "ready_tiktok14",
+      "delivery_route": "github14",
+      "rights_status": "user_declared_source_list",
+      "video_review_status": "automated_media_evidence_passed",
+      "editing_status": "rendered_9x16_title_only",
+      "subtitle_verified": false,
+      "sha256": "d788dfe49fb95453286912cae1cbbaaa88ea9ea59afa9d08fda851bf3a47729c",
+      "category": "League of Legends",
+      "transcript_sha256": "4cef40b84cb126897f9b3ad24ce7deddfeaeff6e550b326a87abbfa7200b4a82",
+      "asr_requires_correction": true,
+      "source_sha256": "9ff3be0cb3b4ef580e0dccd973472f95ec57f8c368648fe2ab1a28b05e0c1e30",
+      "media_review": {
+        "version": 3,
+        "decision": "approved",
+        "method": "automated_local_models",
+        "reviewer": "local-model-review-v2",
+        "reviewed_at": "2026-12-20T15:14:33.834531+00:00",
+        "media_sha256": "d788dfe49fb95453286912cae1cbbaaa88ea9ea59afa9d08fda851bf3a47729c",
+        "transcript_sha256": "4cef40b84cb126897f9b3ad24ce7deddfeaeff6e550b326a87abbfa7200b4a82",
+        "source_sha256": "9ff3be0cb3b4ef580e0dccd973472f95ec57f8c368648fe2ab1a28b05e0c1e30",
+        "evidence_sha256": "8c8b6c9eeca61f35448bea1d65cbb8f3f190706f79c17785a23941900ba1eeb2",
+        "evidence": {
+          "quality_policy": "ranked_practical_v1",
+          "review_method": "sampled_frames_and_full_decode",
+          "source_sha256": "9ff3be0cb3b4ef580e0dccd973472f95ec57f8c368648fe2ab1a28b05e0c1e30",
+          "reviewed_source_sha256": "9ff3be0cb3b4ef580e0dccd973472f95ec57f8c368648fe2ab1a28b05e0c1e30",
+          "duration": 30.016,
+          "timestamps": [
+            0.0,
+            14.933,
+            29.866
+          ],
+          "source_frame_hashes": [
+            "b39575fd14d26c699f15938e54873af882225d67d43670a17f956115e8445daf",
+            "f2989a1f3e9813695bab7a0304cf376b62279ae11d2701fac84e1b334f5c00b9",
+            "34b32087ec763ffd0667ec2173d946913d7ac7fe3ddc2bb8c3e10e62145f7f5a"
+          ],
+          "headline": "tactical look to the left ome44 W ghosting",
+          "source_visual": {
+            "gameplay_visible": true,
+            "complete_payoff": false,
+            "standalone_understandable": false,
+            "safe_for_general_audience": true,
+            "sustained_watchability": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "caption_kind": "game_hud_or_chat_only",
+            "layout_evidence": "Face camera in corner over gameplay, game UI visible, chat window visible, minimap visible, game HUD visible, no browser or desktop window borders visible, no video player or recursive stream visible",
+            "game_name": "League of Legends",
+            "hook_score": 1,
+            "payoff_score": 1,
+            "setup": "No clear setup or payoff visible in frames",
+            "payoff": "No clear payoff visible in frames",
+            "payoff_timestamp": 0.0,
+            "browser_chrome": false,
+            "nested_rebroadcast": false,
+            "existing_captions": false,
+            "frame_problem": "none"
+          },
+          "caption_mode": "title_only",
+          "rendered_word_count": 0,
+          "asr_used": false,
+          "primary_model": null,
+          "secondary_model": null,
+          "vision_model": "qwen3-vl-4b-q4km",
+          "transcript_distance": null,
+          "audio_rms": 0.011848460905815594,
+          "clipped_fraction": 0.0,
+          "caption_scan": {
+            "method": "original_overlays_preserved_no_generated_word_subtitles"
+          },
+          "final_visual": {
+            "evidence": "The frame at 0.00 seconds shows a game overlay with a facecam panel in the bottom right, a game HUD, and a stream chat panel on the left. The text 'tactical look to the left ome44 W ghosting' is overlaid at the top. The game appears to be a",
+            "event_retained": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "composition_quality": "usable",
+            "caption_quality": "readable_title_only",
+            "composition_usable": true,
+            "legible_subtitles": false,
+            "legible_title": true,
+            "browser_chrome": false,
+            "nested_rebroadcast": false
+          },
+          "final_timestamps": [
+            0.0,
+            14.933,
+            29.866
+          ],
+          "final_frame_hashes": [
+            "19b5f122350df4f65bf7cdcea212fc97cb8244c24b16e17328bb274c7d6975f4",
+            "f17e519fe27637ffac71cd6fe57dfbd22325b6c9a4d204de491975cb91c3fa15",
+            "32bd10815e234b2a51843b6e4485ec4a83b236773a6d31f469839f51213a1566"
+          ],
+          "decoded_full_video": true,
+          "media_sha256": "d788dfe49fb95453286912cae1cbbaaa88ea9ea59afa9d08fda851bf3a47729c",
+          "transcript_sha256": "4cef40b84cb126897f9b3ad24ce7deddfeaeff6e550b326a87abbfa7200b4a82"
+        },
+        "checks": {
+          "clip_selection": {
+            "result": "pass",
+            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
+          },
+          "frame_composition": {
+            "result": "pass",
+            "evidence": "The frame at 0.00 seconds shows a game overlay with a facecam panel in the bottom right, a game HUD, and a stream chat panel on the left. The text 'tactical look to the left ome44 W ghosting' is overlaid at the top. The game appears to be a"
+          },
+          "caption_rendering": {
+            "result": "pass",
+            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
+          },
+          "audio_track": {
+            "result": "pass",
+            "evidence": "Decoded full audio; RMS 0.0118, clipping fraction 0.00000. No human listening claim."
+          },
+          "gaming_context": {
+            "result": "pass",
+            "evidence": "Actual sampled gameplay and source metadata checked."
+          }
+        }
+      },
+      "review_assets": {
+        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/agurin-4037049132-d788dfe49fb9-review.zip"
+      }
+    }
+  ],
   "attempts": [
     {
       "clip_id": "43506851",

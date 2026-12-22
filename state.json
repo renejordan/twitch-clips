@@ -1,144 +1,6 @@
 {
   "version": 1,
-  "queue": [
-    {
-      "clip_id": "3805467639",
-      "clip_slug": "BoldRealIguanaNononoCat-c71J4Ra1lZ0e-MLP",
-      "streamer": "papaplatte",
-      "source_url": "https://www.twitch.tv/papaplatte/clip/BoldRealIguanaNononoCat-c71J4Ra1lZ0e-MLP",
-      "original_title": "das kann nicht sein",
-      "hook": "das kann nicht sein",
-      "caption": "das kann nicht sein\n#gaming #gamingde #twitchclips #papaplatte #gamer",
-      "views_at_selection": 484,
-      "original_duration": 18.0,
-      "original_created_at": "2026-12-21T20:09:45Z",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/papaplatte-3805467639-e7050a14aecc.mp4",
-      "transcript_subtitles": false,
-      "created_at": "2026-12-22T16:42:06Z",
-      "status": "ready_tiktok14",
-      "delivery_route": "github14",
-      "rights_status": "user_declared_source_list",
-      "video_review_status": "automated_media_evidence_passed",
-      "editing_status": "rendered_9x16_title_only",
-      "subtitle_verified": false,
-      "sha256": "e7050a14aecca3888a5ac40980ae722274e526c14325124ab86f6dc5508552b5",
-      "category": "Rocket League",
-      "transcript_sha256": "41d8e9195f21e0e78687263ad59f1fffe8fff918f4a1767d1e8543f303108fbc",
-      "asr_requires_correction": true,
-      "source_sha256": "3c48b5a0da4df733bedc4a53e43591bc0f940e93281e607266d9516fd39f484f",
-      "media_review": {
-        "version": 3,
-        "decision": "approved",
-        "method": "automated_local_models",
-        "reviewer": "local-model-review-v2",
-        "reviewed_at": "2026-12-22T16:42:06.310864+00:00",
-        "media_sha256": "e7050a14aecca3888a5ac40980ae722274e526c14325124ab86f6dc5508552b5",
-        "transcript_sha256": "41d8e9195f21e0e78687263ad59f1fffe8fff918f4a1767d1e8543f303108fbc",
-        "source_sha256": "3c48b5a0da4df733bedc4a53e43591bc0f940e93281e607266d9516fd39f484f",
-        "evidence_sha256": "857cdf9fd2dcf3eeb8c9073fe274f66bdb559a8a9c1688009fd0fa28f9b003a9",
-        "evidence": {
-          "quality_policy": "ranked_practical_v1",
-          "review_method": "sampled_frames_and_full_decode",
-          "source_sha256": "3c48b5a0da4df733bedc4a53e43591bc0f940e93281e607266d9516fd39f484f",
-          "reviewed_source_sha256": "3c48b5a0da4df733bedc4a53e43591bc0f940e93281e607266d9516fd39f484f",
-          "duration": 18.922,
-          "timestamps": [
-            0.0,
-            9.386,
-            18.772
-          ],
-          "source_frame_hashes": [
-            "0a4baa89457eee961e57739416a2846f1a700f4df5f2f4caab1ae63534a11c4a",
-            "5d87cf1b1e0eafdfc52a392d956cf4a0d48491337003be924c49f1e062c653e1",
-            "906bb91d0dab38d4ca89aa0fa3ee5e533d7e02a923dc0522276ff3dec4f0a84a"
-          ],
-          "headline": "das kann nicht sein",
-          "source_visual": {
-            "gameplay_visible": true,
-            "complete_payoff": true,
-            "standalone_understandable": true,
-            "safe_for_general_audience": true,
-            "sustained_watchability": false,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "caption_kind": "game_hud_or_chat_only",
-            "layout_evidence": "A face camera in a corner over gameplay, with game HUD and chat visible, and a visible outcome (loss, goal, replay).",
-            "game_name": "Rocket League",
-            "hook_score": 3,
-            "payoff_score": 3,
-            "setup": "Player 1 scores a goal, triggering a replay and visible reaction from the streamer.",
-            "payoff": "The goal is confirmed with a 'TOR VON PLAYER 1!' message and a replay, followed by the streamer's reaction to the goal and the game's outcome (loss).",
-            "payoff_timestamp": 9.386,
-            "browser_chrome": false,
-            "nested_rebroadcast": false,
-            "existing_captions": false,
-            "frame_problem": "none"
-          },
-          "caption_mode": "title_only",
-          "rendered_word_count": 0,
-          "asr_used": false,
-          "primary_model": null,
-          "secondary_model": null,
-          "vision_model": "qwen3-vl-4b-q4km",
-          "transcript_distance": null,
-          "audio_rms": 0.06530518591938489,
-          "clipped_fraction": 0.0,
-          "caption_scan": {
-            "method": "original_overlays_preserved_no_generated_word_subtitles"
-          },
-          "final_visual": {
-            "evidence": "The frame at 0.00 seconds shows a game screen with a 'LOSI' message and a facecam panel above gameplay. The frame at 9.39 seconds shows a 'TOR VON PLAYER 1!' message and a replay button. The frame at 18.77 seconds shows a replay screen with",
-            "event_retained": true,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "composition_quality": "usable",
-            "caption_quality": "readable_title_only",
-            "composition_usable": true,
-            "legible_subtitles": false,
-            "legible_title": true,
-            "browser_chrome": false,
-            "nested_rebroadcast": false
-          },
-          "final_timestamps": [
-            0.0,
-            9.386,
-            18.772
-          ],
-          "final_frame_hashes": [
-            "ee44e9aa3af5885287fdf5c539d9de6816f06ce8f9fcffdfa07a2c48c155d47b",
-            "af811fa85dd996e48f3a03f3aa436fe4f6215430b7e303ab85eeab731dd92092",
-            "42c16c4b239d30e1428df92ac07dade078e72707d8edb6d09db31b623d9135a9"
-          ],
-          "decoded_full_video": true,
-          "media_sha256": "e7050a14aecca3888a5ac40980ae722274e526c14325124ab86f6dc5508552b5",
-          "transcript_sha256": "41d8e9195f21e0e78687263ad59f1fffe8fff918f4a1767d1e8543f303108fbc"
-        },
-        "checks": {
-          "clip_selection": {
-            "result": "pass",
-            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
-          },
-          "frame_composition": {
-            "result": "pass",
-            "evidence": "The frame at 0.00 seconds shows a game screen with a 'LOSI' message and a facecam panel above gameplay. The frame at 9.39 seconds shows a 'TOR VON PLAYER 1!' message and a replay button. The frame at 18.77 seconds shows a replay screen with"
-          },
-          "caption_rendering": {
-            "result": "pass",
-            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
-          },
-          "audio_track": {
-            "result": "pass",
-            "evidence": "Decoded full audio; RMS 0.0653, clipping fraction 0.00000. No human listening claim."
-          },
-          "gaming_context": {
-            "result": "pass",
-            "evidence": "Actual sampled gameplay and source metadata checked."
-          }
-        }
-      },
-      "review_assets": {
-        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/papaplatte-3805467639-e7050a14aecc-review.zip"
-      }
-    }
-  ],
+  "queue": [],
   "attempts": [
     {
       "clip_id": "43506851",
@@ -254,14 +116,17 @@
       "streamer": "papaplatte",
       "sha256": "e7050a14aecca3888a5ac40980ae722274e526c14325124ab86f6dc5508552b5",
       "source_sha256": "3c48b5a0da4df733bedc4a53e43591bc0f940e93281e607266d9516fd39f484f",
-      "status": "pending",
+      "status": "verified_public",
       "asset_title": "tiktok14-3805467639-e7050a14aecc.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/papaplatte-3805467639-e7050a14aecc.mp4",
       "clip_slug": "BoldRealIguanaNononoCat-c71J4Ra1lZ0e-MLP",
       "original_created_at": "2026-12-21T20:09:45Z",
       "source_deadline": "2026-12-24T20:09:45Z",
       "buffer_post_id": "6b2aa9e65f2e5db461a71a02",
-      "last_reconcile_at": "2026-12-22T17:17:28Z"
+      "last_reconcile_at": "2026-12-22T17:17:28Z",
+      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7722171380850052385",
+      "sent_at": "2026-12-22T16:50:27Z",
+      "verified_at": "2026-12-22T17:17:29Z"
     }
   ],
   "last_production": {

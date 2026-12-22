@@ -254,12 +254,13 @@
       "streamer": "papaplatte",
       "sha256": "e7050a14aecca3888a5ac40980ae722274e526c14325124ab86f6dc5508552b5",
       "source_sha256": "3c48b5a0da4df733bedc4a53e43591bc0f940e93281e607266d9516fd39f484f",
-      "status": "reserved",
+      "status": "pending",
       "asset_title": "tiktok14-3805467639-e7050a14aecc.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/papaplatte-3805467639-e7050a14aecc.mp4",
       "clip_slug": "BoldRealIguanaNononoCat-c71J4Ra1lZ0e-MLP",
       "original_created_at": "2026-12-21T20:09:45Z",
-      "source_deadline": "2026-12-24T20:09:45Z"
+      "source_deadline": "2026-12-24T20:09:45Z",
+      "buffer_post_id": "6b2aa9e65f2e5db461a71a02"
     }
   ],
   "last_production": {

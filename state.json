@@ -247,6 +247,19 @@
       "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7721504396034510119",
       "sent_at": "2026-12-20T21:42:05Z",
       "verified_at": "2026-12-21T18:52:45Z"
+    },
+    {
+      "clip_id": "3805467639",
+      "reserved_at": "2026-12-22T16:48:36Z",
+      "streamer": "papaplatte",
+      "sha256": "e7050a14aecca3888a5ac40980ae722274e526c14325124ab86f6dc5508552b5",
+      "source_sha256": "3c48b5a0da4df733bedc4a53e43591bc0f940e93281e607266d9516fd39f484f",
+      "status": "reserved",
+      "asset_title": "tiktok14-3805467639-e7050a14aecc.mp4",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/papaplatte-3805467639-e7050a14aecc.mp4",
+      "clip_slug": "BoldRealIguanaNononoCat-c71J4Ra1lZ0e-MLP",
+      "original_created_at": "2026-12-21T20:09:45Z",
+      "source_deadline": "2026-12-24T20:09:45Z"
     }
   ],
   "last_production": {

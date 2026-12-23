@@ -1,144 +1,6 @@
 {
   "version": 1,
-  "queue": [
-    {
-      "clip_id": "2252489001",
-      "clip_slug": "HealthyKindLampNerfRedBlaster-iWQ8CqDXcva01LNn",
-      "streamer": "metashi12",
-      "source_url": "https://www.twitch.tv/metashi12/clip/HealthyKindLampNerfRedBlaster-iWQ8CqDXcva01LNn",
-      "original_title": "Er ist am Arsch HAHAHA",
-      "hook": "Er ist am Arsch HAHAHA",
-      "caption": "Er ist am Arsch HAHAHA\n#gaming #wow #twitchclips #metashi12 #gamer",
-      "views_at_selection": 402,
-      "original_duration": 30.0,
-      "original_created_at": "2026-12-22T11:06:25Z",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/metashi12-2252489001-01c38e5730a4.mp4",
-      "transcript_subtitles": false,
-      "created_at": "2026-12-22T22:59:31Z",
-      "status": "ready_tiktok14",
-      "delivery_route": "github14",
-      "rights_status": "user_declared_source_list",
-      "video_review_status": "automated_media_evidence_passed",
-      "editing_status": "rendered_9x16_title_only",
-      "subtitle_verified": false,
-      "sha256": "01c38e5730a4ae5cb910b777664c91358b6d5cf1e038600a157b1ff1c746b35d",
-      "category": "World of Warcraft",
-      "transcript_sha256": "6fc4870ce65d215485b0cf60e782bc27c47c1b05df05dad6509b94817f66e834",
-      "asr_requires_correction": true,
-      "source_sha256": "abe96c160b8ff3148606460d2dcf9d6667aaea3cd21029c97a6f7adc40fbcfba",
-      "media_review": {
-        "version": 3,
-        "decision": "approved",
-        "method": "automated_local_models",
-        "reviewer": "local-model-review-v2",
-        "reviewed_at": "2026-12-22T22:59:31.631555+00:00",
-        "media_sha256": "01c38e5730a4ae5cb910b777664c91358b6d5cf1e038600a157b1ff1c746b35d",
-        "transcript_sha256": "6fc4870ce65d215485b0cf60e782bc27c47c1b05df05dad6509b94817f66e834",
-        "source_sha256": "abe96c160b8ff3148606460d2dcf9d6667aaea3cd21029c97a6f7adc40fbcfba",
-        "evidence_sha256": "b9c4e7ea7659396fb516d69298ac1ca14e24d107590688034461d5bce02a789e",
-        "evidence": {
-          "quality_policy": "ranked_practical_v1",
-          "review_method": "sampled_frames_and_full_decode",
-          "source_sha256": "abe96c160b8ff3148606460d2dcf9d6667aaea3cd21029c97a6f7adc40fbcfba",
-          "reviewed_source_sha256": "abe96c160b8ff3148606460d2dcf9d6667aaea3cd21029c97a6f7adc40fbcfba",
-          "duration": 30.002,
-          "timestamps": [
-            0.0,
-            14.926,
-            29.852
-          ],
-          "source_frame_hashes": [
-            "5998e954b44164ac505338381ae7df8d8f5c8db168d3a7ab0bbc65b6c652b890",
-            "3405a7809e9bc61847b2ebeca860a1ceb91d82b0f9c778143019dff01d1fd309",
-            "32f541f739fe60bd17564b5d4745549ce9f5fd68e825db060a185a13e531228e"
-          ],
-          "headline": "Er ist am Arsch HAHAHA",
-          "source_visual": {
-            "gameplay_visible": true,
-            "complete_payoff": false,
-            "standalone_understandable": false,
-            "safe_for_general_audience": true,
-            "sustained_watchability": false,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "caption_kind": "game_hud_or_chat_only",
-            "layout_evidence": "Face camera in corner over gameplay, chat and HUD visible, no browser or desktop elements",
-            "game_name": "World of Warcraft",
-            "hook_score": 1,
-            "payoff_score": 1,
-            "setup": "No clear setup or payoff visible; generic movement and chat",
-            "payoff": "No visible outcome or reaction; no win/loss or action payoff visible",
-            "payoff_timestamp": 0.0,
-            "browser_chrome": false,
-            "nested_rebroadcast": false,
-            "existing_captions": false,
-            "frame_problem": "none"
-          },
-          "caption_mode": "title_only",
-          "rendered_word_count": 0,
-          "asr_used": false,
-          "primary_model": null,
-          "secondary_model": null,
-          "vision_model": "qwen3-vl-4b-q4km",
-          "transcript_distance": null,
-          "audio_rms": 0.03921875317281689,
-          "clipped_fraction": 0.0,
-          "caption_scan": {
-            "method": "original_overlays_preserved_no_generated_word_subtitles"
-          },
-          "final_visual": {
-            "evidence": "The frame at 0.00 seconds shows a top-down view of a Minecraft-like game with a character in a desert environment. The streamer's facecam is visible in the bottom left corner, and the game's HUD, including health bars, skill icons, and chat",
-            "event_retained": true,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "composition_quality": "usable",
-            "caption_quality": "readable_title_only",
-            "composition_usable": true,
-            "legible_subtitles": false,
-            "legible_title": true,
-            "browser_chrome": false,
-            "nested_rebroadcast": false
-          },
-          "final_timestamps": [
-            0.0,
-            14.926,
-            29.852
-          ],
-          "final_frame_hashes": [
-            "365b4c0e45dd7fcd2faad2a0d7ac8a475f6385bc683a48c8510ce38859410c5c",
-            "7df070e543c710cf33ff887f3c00f4bfe4754705a26bfe03e536ec4f293469f8",
-            "0cf405ab0ef0e996a8ff664fc01fb3a874f2ba8a511329ec6b49e7358b33ac13"
-          ],
-          "decoded_full_video": true,
-          "media_sha256": "01c38e5730a4ae5cb910b777664c91358b6d5cf1e038600a157b1ff1c746b35d",
-          "transcript_sha256": "6fc4870ce65d215485b0cf60e782bc27c47c1b05df05dad6509b94817f66e834"
-        },
-        "checks": {
-          "clip_selection": {
-            "result": "pass",
-            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
-          },
-          "frame_composition": {
-            "result": "pass",
-            "evidence": "The frame at 0.00 seconds shows a top-down view of a Minecraft-like game with a character in a desert environment. The streamer's facecam is visible in the bottom left corner, and the game's HUD, including health bars, skill icons, and chat"
-          },
-          "caption_rendering": {
-            "result": "pass",
-            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
-          },
-          "audio_track": {
-            "result": "pass",
-            "evidence": "Decoded full audio; RMS 0.0392, clipping fraction 0.00000. No human listening claim."
-          },
-          "gaming_context": {
-            "result": "pass",
-            "evidence": "Actual sampled gameplay and source metadata checked."
-          }
-        }
-      },
-      "review_assets": {
-        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/metashi12-2252489001-01c38e5730a4-review.zip"
-      }
-    }
-  ],
+  "queue": [],
   "attempts": [
     {
       "clip_id": "43506851",
@@ -272,14 +134,17 @@
       "streamer": "metashi12",
       "sha256": "01c38e5730a4ae5cb910b777664c91358b6d5cf1e038600a157b1ff1c746b35d",
       "source_sha256": "abe96c160b8ff3148606460d2dcf9d6667aaea3cd21029c97a6f7adc40fbcfba",
-      "status": "pending",
+      "status": "verified_public",
       "asset_title": "tiktok14-2252489001-01c38e5730a4.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/metashi12-2252489001-01c38e5730a4.mp4",
       "clip_slug": "HealthyKindLampNerfRedBlaster-iWQ8CqDXcva01LNn",
       "original_created_at": "2026-12-22T11:06:25Z",
       "source_deadline": "2026-12-25T11:06:25Z",
       "buffer_post_id": "6b2bf72ac2a283d4c6645344",
-      "last_reconcile_at": "2026-12-23T16:54:22Z"
+      "last_reconcile_at": "2026-12-23T16:54:22Z",
+      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7722537817145888033",
+      "sent_at": "2026-12-23T16:31:48Z",
+      "verified_at": "2026-12-23T16:54:24Z"
     }
   ],
   "last_production": {

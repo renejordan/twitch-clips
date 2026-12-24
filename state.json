@@ -1,144 +1,6 @@
 {
   "version": 1,
-  "queue": [
-    {
-      "clip_id": "2438374288",
-      "clip_slug": "PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc",
-      "streamer": "trymacs",
-      "source_url": "https://www.twitch.tv/trymacs/clip/PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc",
-      "original_title": "Fröhliche Weihnachten! Random Squads ne Freude machen! !ESN !Wolt !Nobomi !Prepmymeal !Loco !Dolly",
-      "hook": "Fröhliche Weihnachten! Random Squads ne Freude…",
-      "caption": "Fröhliche Weihnachten! Random Squads ne Freude…\n#gaming #fortnite #twitchclips #trymacs #gamer",
-      "views_at_selection": 405,
-      "original_duration": 30.0,
-      "original_created_at": "2026-12-24T13:12:37Z",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/trymacs-2438374288-32a3473db6af.mp4",
-      "transcript_subtitles": false,
-      "created_at": "2026-12-24T16:26:14Z",
-      "status": "ready_tiktok14",
-      "delivery_route": "github14",
-      "rights_status": "user_declared_source_list",
-      "video_review_status": "automated_media_evidence_passed",
-      "editing_status": "rendered_9x16_title_only",
-      "subtitle_verified": false,
-      "sha256": "32a3473db6afca9d60f05431cd3f4a59633bd53a41f5fb8ccc75381df0c1bc91",
-      "category": "Fortnite",
-      "transcript_sha256": "63ee336891b716fa14d1eda7b4b2b0664b3d30330173e7c645ecaf9868fa7556",
-      "asr_requires_correction": true,
-      "source_sha256": "c29f7c9d9c16cd4fa25c2bb17759d21ba1f5d08c55347206409de7f7dc41607a",
-      "media_review": {
-        "version": 3,
-        "decision": "approved",
-        "method": "automated_local_models",
-        "reviewer": "local-model-review-v2",
-        "reviewed_at": "2026-12-24T16:26:14.506481+00:00",
-        "media_sha256": "32a3473db6afca9d60f05431cd3f4a59633bd53a41f5fb8ccc75381df0c1bc91",
-        "transcript_sha256": "63ee336891b716fa14d1eda7b4b2b0664b3d30330173e7c645ecaf9868fa7556",
-        "source_sha256": "c29f7c9d9c16cd4fa25c2bb17759d21ba1f5d08c55347206409de7f7dc41607a",
-        "evidence_sha256": "83cbe20329c608e7803cf9a23d6f1ce74fb85e03f04b945d2994a26356e9f2e3",
-        "evidence": {
-          "quality_policy": "ranked_practical_v1",
-          "review_method": "sampled_frames_and_full_decode",
-          "source_sha256": "c29f7c9d9c16cd4fa25c2bb17759d21ba1f5d08c55347206409de7f7dc41607a",
-          "reviewed_source_sha256": "c29f7c9d9c16cd4fa25c2bb17759d21ba1f5d08c55347206409de7f7dc41607a",
-          "duration": 30.016,
-          "timestamps": [
-            0.0,
-            14.933,
-            29.866
-          ],
-          "source_frame_hashes": [
-            "f020735ab5fe752fe64be7efe26398dbd939b0e7c840ab03232788f2a937d4bc",
-            "737751b3df3f0b123e12598a037df12da81cdd27961f477d57436138bb7400cd",
-            "4287a57c5da6e66f069d1d153bd2b3ac2be642e797a52c8cb8afe1c28aa13b6b"
-          ],
-          "headline": "Fröhliche Weihnachten! Random Squads ne Freude…",
-          "source_visual": {
-            "gameplay_visible": true,
-            "complete_payoff": false,
-            "standalone_understandable": false,
-            "safe_for_general_audience": true,
-            "sustained_watchability": false,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "caption_kind": "game_hud_or_chat_only",
-            "layout_evidence": "A face camera in a corner over gameplay with a visible game HUD including minimap, health, inventory, and chat, and a player character in a blue outfit holding a weapon.",
-            "game_name": "Fortnite",
-            "hook_score": 1,
-            "payoff_score": 1,
-            "setup": "A player in Fortnite is positioned behind a wall of ice blocks, aiming a weapon, with a visible minimap and inventory.",
-            "payoff": "The player is not shown to have taken any action that results in a win or loss; the game continues with no visible outcome or reaction from the player or the game environment.",
-            "payoff_timestamp": 0.0,
-            "browser_chrome": false,
-            "nested_rebroadcast": false,
-            "existing_captions": false,
-            "frame_problem": "none"
-          },
-          "caption_mode": "title_only",
-          "rendered_word_count": 0,
-          "asr_used": false,
-          "primary_model": null,
-          "secondary_model": null,
-          "vision_model": "qwen3-vl-4b-q4km",
-          "transcript_distance": null,
-          "audio_rms": 0.05697797773159731,
-          "clipped_fraction": 0.0,
-          "caption_scan": {
-            "method": "original_overlays_preserved_no_generated_word_subtitles"
-          },
-          "final_visual": {
-            "evidence": "The frame at 0.00 seconds shows a split-screen layout with a game overlay on the left and a facecam panel on the right. The game is Fortnite, with a player character positioned behind ice blocks, holding a weapon, and visible minimap and UI",
-            "event_retained": true,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "composition_quality": "usable",
-            "caption_quality": "readable_title_only",
-            "composition_usable": true,
-            "legible_subtitles": false,
-            "legible_title": true,
-            "browser_chrome": false,
-            "nested_rebroadcast": false
-          },
-          "final_timestamps": [
-            0.0,
-            14.933,
-            29.866
-          ],
-          "final_frame_hashes": [
-            "cd53892d2cbc8fdf79aa18fc8e6f33ca2d8fcaa202923efd8188b53e7499f895",
-            "5789e58473f0c0a75ee8175ad7b264d27c526570e771cb2ce6f76f27fb364060",
-            "64bc36cf510d8551bc3b9623ce8736d6f3f42a0aeb646de6a439f3c847b1fa3e"
-          ],
-          "decoded_full_video": true,
-          "media_sha256": "32a3473db6afca9d60f05431cd3f4a59633bd53a41f5fb8ccc75381df0c1bc91",
-          "transcript_sha256": "63ee336891b716fa14d1eda7b4b2b0664b3d30330173e7c645ecaf9868fa7556"
-        },
-        "checks": {
-          "clip_selection": {
-            "result": "pass",
-            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
-          },
-          "frame_composition": {
-            "result": "pass",
-            "evidence": "The frame at 0.00 seconds shows a split-screen layout with a game overlay on the left and a facecam panel on the right. The game is Fortnite, with a player character positioned behind ice blocks, holding a weapon, and visible minimap and UI"
-          },
-          "caption_rendering": {
-            "result": "pass",
-            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
-          },
-          "audio_track": {
-            "result": "pass",
-            "evidence": "Decoded full audio; RMS 0.0570, clipping fraction 0.00000. No human listening claim."
-          },
-          "gaming_context": {
-            "result": "pass",
-            "evidence": "Actual sampled gameplay and source metadata checked."
-          }
-        }
-      },
-      "review_assets": {
-        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/trymacs-2438374288-32a3473db6af-review.zip"
-      }
-    }
-  ],
+  "queue": [],
   "attempts": [
     {
       "clip_id": "43506851",
@@ -308,14 +170,17 @@
       "streamer": "trymacs",
       "sha256": "32a3473db6afca9d60f05431cd3f4a59633bd53a41f5fb8ccc75381df0c1bc91",
       "source_sha256": "c29f7c9d9c16cd4fa25c2bb17759d21ba1f5d08c55347206409de7f7dc41607a",
-      "status": "pending",
+      "status": "verified_public",
       "asset_title": "tiktok14-2438374288-32a3473db6af.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/trymacs-2438374288-32a3473db6af.mp4",
       "clip_slug": "PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc",
       "original_created_at": "2026-12-24T13:12:37Z",
       "source_deadline": "2026-12-27T13:12:37Z",
       "buffer_post_id": "6b2d4a3b61e424a9f8a492cf",
-      "last_reconcile_at": "2026-12-24T16:52:58Z"
+      "last_reconcile_at": "2026-12-24T16:52:58Z",
+      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7722910605421677857",
+      "sent_at": "2026-12-24T16:38:58Z",
+      "verified_at": "2026-12-24T16:52:59Z"
     }
   ],
   "last_production": {

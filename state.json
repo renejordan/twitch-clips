@@ -308,12 +308,13 @@
       "streamer": "trymacs",
       "sha256": "32a3473db6afca9d60f05431cd3f4a59633bd53a41f5fb8ccc75381df0c1bc91",
       "source_sha256": "c29f7c9d9c16cd4fa25c2bb17759d21ba1f5d08c55347206409de7f7dc41607a",
-      "status": "reserved",
+      "status": "pending",
       "asset_title": "tiktok14-2438374288-32a3473db6af.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/trymacs-2438374288-32a3473db6af.mp4",
       "clip_slug": "PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc",
       "original_created_at": "2026-12-24T13:12:37Z",
-      "source_deadline": "2026-12-27T13:12:37Z"
+      "source_deadline": "2026-12-27T13:12:37Z",
+      "buffer_post_id": "6b2d4a3b61e424a9f8a492cf"
     }
   ],
   "last_production": {

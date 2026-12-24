@@ -3,24 +3,6 @@
   "queue": [],
   "attempts": [
     {
-      "clip_id": "43506851",
-      "reserved_at": "2026-12-17T19:38:29Z",
-      "streamer": "noway4u_sir",
-      "sha256": "8f6f510b08a804e1617da6cb7842c7a0a965e169b8bc77b11818c85edce80469",
-      "source_sha256": "b888ba5478657ab3f6a2990fd1f165bf540625adbd76f2206ea64edae12e88de",
-      "status": "verified_public",
-      "asset_title": "tiktok14-43506851-8f6f510b08a8.mp4",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/noway4u_sir-43506851-8f6f510b08a8.mp4",
-      "clip_slug": "ScaryOnerousGoldfishRalpherZ-NUkN5r9-v6luZF9b",
-      "original_created_at": "2026-12-16T21:41:15Z",
-      "source_deadline": "2026-12-19T21:41:15Z",
-      "buffer_post_id": "6b243a37755da3bd20f47ee6",
-      "last_reconcile_at": "2026-12-17T19:41:45Z",
-      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7720359727749696801",
-      "sent_at": "2026-12-17T19:40:15Z",
-      "verified_at": "2026-12-17T19:41:46Z"
-    },
-    {
       "clip_id": "3602656489",
       "reserved_at": "2026-12-18T15:54:27Z",
       "streamer": "naguura",
@@ -271,15 +253,6 @@
   },
   "rejected": [
     {
-      "clip_id": "131323053",
-      "clip_slug": "PoorSpineyRadicchioSeemsGood-H5RJQicvXXHN9wvK",
-      "streamer": "noway4u_sir",
-      "source_url": "https://www.twitch.tv/noway4u_sir/clip/PoorSpineyRadicchioSeemsGood-H5RJQicvXXHN9wvK",
-      "status": "quality_rejected",
-      "created_at": "2026-12-17T19:31:00Z",
-      "reason": "qa_visual_gameplay_visible"
-    },
-    {
       "clip_id": "250086279",
       "clip_slug": "GentleSparklingYakinikuTheTarFu-0yXeL_wDfR7h1m-g",
       "streamer": "naguura",
@@ -362,7 +335,7 @@
   ],
   "last_prepare_hour": "2026-12-24T16",
   "last_prefetch_hour": "2026-11-03T13",
-  "archived_verified_count": 243,
+  "archived_verified_count": 244,
   "used_ids": [
     "1001913153",
     "1008150185",
@@ -395,6 +368,7 @@
     "1266944851",
     "1273611827",
     "1276636434",
+    "131323053",
     "1315557671",
     "1322757433",
     "1327874565",
@@ -655,6 +629,7 @@
     "4289777201",
     "433948050",
     "434873600",
+    "43506851",
     "443088016",
     "471578372",
     "500776601",
@@ -704,5 +679,5 @@
     "947863308",
     "968551733"
   ],
-  "archived_rejected_count": 96
+  "archived_rejected_count": 97
 }

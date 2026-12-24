@@ -341,6 +341,15 @@
       "status": "quality_rejected",
       "created_at": "2026-12-24T22:48:48Z",
       "reason": "qa_visual_gameplay_visible"
+    },
+    {
+      "clip_id": "431177159",
+      "clip_slug": "BitterIronicDolphinUWot-mZMKuv3sGR73UKmS",
+      "streamer": "trymacs",
+      "source_url": "https://www.twitch.tv/trymacs/clip/BitterIronicDolphinUWot-mZMKuv3sGR73UKmS",
+      "status": "quality_rejected",
+      "created_at": "2026-12-24T22:48:48Z",
+      "reason": "qa_duration_invalid"
     }
   ],
   "last_commissioning_hour": "2026-10-18T11",

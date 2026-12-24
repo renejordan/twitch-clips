@@ -166,25 +166,26 @@
     }
   ],
   "last_production": {
-    "at": "2026-12-24T16:26:14Z",
-    "result": "ready",
+    "at": "2026-12-24T22:48:48Z",
+    "result": "quality_rejected",
     "counts": {
       "listing_requested": 100,
       "listing_ok": 100,
-      "listing_duration_prefilter": 83,
-      "listing_age_prefilter": 713,
-      "discovered": 924,
-      "metadata_requested": 920,
-      "gaming_category_not_verified": 680,
-      "qualified_metadata": 217,
-      "title_too_short": 23,
-      "download_attempted": 1,
-      "render_attempted": 1,
-      "render_ok": 1
+      "listing_duration_prefilter": 73,
+      "listing_age_prefilter": 749,
+      "discovered": 830,
+      "metadata_requested": 826,
+      "gaming_category_not_verified": 612,
+      "qualified_metadata": 195,
+      "title_too_short": 19,
+      "download_attempted": 3,
+      "render_attempted": 3,
+      "qa_visual_gameplay_visible": 2,
+      "qa_duration_invalid": 1
     },
     "candidate": {
-      "clip_id": "2438374288",
-      "clip_slug": "PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc",
+      "clip_id": "431177159",
+      "clip_slug": "BitterIronicDolphinUWot-mZMKuv3sGR73UKmS",
       "streamer": "trymacs"
     }
   },
@@ -360,7 +361,7 @@
       "reason": "unsupported_title_glyph"
     }
   ],
-  "last_prepare_hour": "2026-12-24T16",
+  "last_prepare_hour": "2026-12-24T22",
   "last_prefetch_hour": "2026-11-03T13",
   "archived_verified_count": 244,
   "used_ids": [

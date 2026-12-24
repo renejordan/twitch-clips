@@ -304,27 +304,26 @@
     }
   ],
   "last_production": {
-    "at": "2026-12-23T22:52:05Z",
+    "at": "2026-12-24T16:26:14Z",
     "result": "ready",
     "counts": {
       "listing_requested": 100,
       "listing_ok": 100,
-      "listing_duration_prefilter": 81,
-      "listing_age_prefilter": 722,
-      "discovered": 1002,
-      "metadata_requested": 1000,
-      "gaming_category_not_verified": 821,
-      "qualified_metadata": 162,
-      "title_too_short": 17,
-      "download_attempted": 2,
-      "render_attempted": 2,
-      "qa_visual_gameplay_visible": 1,
+      "listing_duration_prefilter": 83,
+      "listing_age_prefilter": 713,
+      "discovered": 924,
+      "metadata_requested": 920,
+      "gaming_category_not_verified": 680,
+      "qualified_metadata": 217,
+      "title_too_short": 23,
+      "download_attempted": 1,
+      "render_attempted": 1,
       "render_ok": 1
     },
     "candidate": {
-      "clip_id": "92427934",
-      "clip_slug": "SmoggySneakyWaffleRaccAttack-s9gFDEaaPmN1mQbd",
-      "streamer": "metashi12"
+      "clip_id": "2438374288",
+      "clip_slug": "PlausibleBillowingEggnogOptimizePrime-unJKoBTjxBRy7MLc",
+      "streamer": "trymacs"
     }
   },
   "prepare_scans": {
@@ -481,7 +480,7 @@
       "reason": "unsupported_title_glyph"
     }
   ],
-  "last_prepare_hour": "2026-12-23T22",
+  "last_prepare_hour": "2026-12-24T16",
   "last_prefetch_hour": "2026-11-03T13",
   "archived_verified_count": 243,
   "used_ids": [

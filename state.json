@@ -301,6 +301,19 @@
       "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7723281856912739617",
       "sent_at": "2026-12-25T16:39:38Z",
       "verified_at": "2026-12-25T16:53:54Z"
+    },
+    {
+      "clip_id": "1791475523",
+      "reserved_at": "2026-12-25T22:56:45Z",
+      "streamer": "livewithmelina",
+      "sha256": "fc498999446b786a96886c2342ab8c32c8b60c55a2d5b41d19b4c80c5e67c043",
+      "source_sha256": "010ace2e92e0853ed6fa0d44285aee11748eca3a2cecd2b8b633a82fdeb321a8",
+      "status": "reserved",
+      "asset_title": "tiktok14-1791475523-fc498999446b.mp4",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/livewithmelina-1791475523-fc498999446b.mp4",
+      "clip_slug": "TardyLitigiousGrassHassaanChop-uM6zTx1s2QNn7avd",
+      "original_created_at": "2026-12-25T13:08:16Z",
+      "source_deadline": "2026-12-28T13:08:16Z"
     }
   ],
   "last_production": {

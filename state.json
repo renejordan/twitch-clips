@@ -290,12 +290,13 @@
       "streamer": "trymacs",
       "sha256": "12bc79e00966469cf7ed5fadb2090a894628598ac3b128cd01fac45c20caaa6f",
       "source_sha256": "fed339bc8f302f64dabbcda6700c4582df954b6a901b3025ac8e348ad6b1bd0e",
-      "status": "reserved",
+      "status": "pending",
       "asset_title": "tiktok14-2384250813-12bc79e00966.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/trymacs-2384250813-12bc79e00966.mp4",
       "clip_slug": "AgileUnsightlyAdminBCWarrior-RWrfkDe6M338vmil",
       "original_created_at": "2026-12-24T20:23:34Z",
-      "source_deadline": "2026-12-27T20:23:34Z"
+      "source_deadline": "2026-12-27T20:23:34Z",
+      "buffer_post_id": "6b2e9be21190b2fe84a8a78f"
     }
   ],
   "last_production": {

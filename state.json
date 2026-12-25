@@ -1,6 +1,144 @@
 {
   "version": 1,
-  "queue": [],
+  "queue": [
+    {
+      "clip_id": "2384250813",
+      "clip_slug": "AgileUnsightlyAdminBCWarrior-RWrfkDe6M338vmil",
+      "streamer": "trymacs",
+      "source_url": "https://www.twitch.tv/trymacs/clip/AgileUnsightlyAdminBCWarrior-RWrfkDe6M338vmil",
+      "original_title": "nice hairs",
+      "hook": "nice hairs",
+      "caption": "nice hairs\n#gaming #fortnite #twitchclips #trymacs #gamer",
+      "views_at_selection": 257,
+      "original_duration": 30.0,
+      "original_created_at": "2026-12-24T20:23:34Z",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/trymacs-2384250813-12bc79e00966.mp4",
+      "transcript_subtitles": false,
+      "created_at": "2026-12-25T16:31:02Z",
+      "status": "ready_tiktok14",
+      "delivery_route": "github14",
+      "rights_status": "user_declared_source_list",
+      "video_review_status": "automated_media_evidence_passed",
+      "editing_status": "rendered_9x16_title_only",
+      "subtitle_verified": false,
+      "sha256": "12bc79e00966469cf7ed5fadb2090a894628598ac3b128cd01fac45c20caaa6f",
+      "category": "Fortnite",
+      "transcript_sha256": "06189a4f5f5ada5e964135910d6d989e822b3c6eed34a0ac8f73749a780999bc",
+      "asr_requires_correction": true,
+      "source_sha256": "fed339bc8f302f64dabbcda6700c4582df954b6a901b3025ac8e348ad6b1bd0e",
+      "media_review": {
+        "version": 3,
+        "decision": "approved",
+        "method": "automated_local_models",
+        "reviewer": "local-model-review-v2",
+        "reviewed_at": "2026-12-25T16:31:02.265680+00:00",
+        "media_sha256": "12bc79e00966469cf7ed5fadb2090a894628598ac3b128cd01fac45c20caaa6f",
+        "transcript_sha256": "06189a4f5f5ada5e964135910d6d989e822b3c6eed34a0ac8f73749a780999bc",
+        "source_sha256": "fed339bc8f302f64dabbcda6700c4582df954b6a901b3025ac8e348ad6b1bd0e",
+        "evidence_sha256": "56e4ce369d0ac44b43c64daf2fdf32b3eb2ab85d59f4351c5afc0afd03697a9c",
+        "evidence": {
+          "quality_policy": "ranked_practical_v1",
+          "review_method": "sampled_frames_and_full_decode",
+          "source_sha256": "fed339bc8f302f64dabbcda6700c4582df954b6a901b3025ac8e348ad6b1bd0e",
+          "reviewed_source_sha256": "fed339bc8f302f64dabbcda6700c4582df954b6a901b3025ac8e348ad6b1bd0e",
+          "duration": 30.016,
+          "timestamps": [
+            0.0,
+            14.933,
+            29.866
+          ],
+          "source_frame_hashes": [
+            "a2ba126a87be94a2d45d30e71c2a5b3a89b7688af8f4b257eef3f4bb82106076",
+            "5bded43c881f7b4c32e818ac29eba67fa31913cc59a9079dfd99f5dc7931fb2e",
+            "10885f89e7d32742724437fe74607741bcfc958b30fadefe381a7bed19f1c202"
+          ],
+          "headline": "nice hairs",
+          "source_visual": {
+            "gameplay_visible": true,
+            "complete_payoff": false,
+            "standalone_understandable": false,
+            "safe_for_general_audience": true,
+            "sustained_watchability": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "caption_kind": "game_hud_or_chat_only",
+            "layout_evidence": "A face camera in a corner over gameplay, with game HUD visible including health, ammo, map, and chat, and a player wearing a Santa hat.",
+            "game_name": "Fortnite",
+            "hook_score": 1,
+            "payoff_score": 1,
+            "setup": "Player is in a building with a view of the map and chat, holding a weapon.",
+            "payoff": "No clear outcome or payoff visible; gameplay continues without significant event or reaction from the player or game mechanics.",
+            "payoff_timestamp": 0.0,
+            "browser_chrome": false,
+            "nested_rebroadcast": false,
+            "existing_captions": false,
+            "frame_problem": "none"
+          },
+          "caption_mode": "title_only",
+          "rendered_word_count": 0,
+          "asr_used": false,
+          "primary_model": null,
+          "secondary_model": null,
+          "vision_model": "qwen3-vl-4b-q4km",
+          "transcript_distance": null,
+          "audio_rms": 0.021136392111844052,
+          "clipped_fraction": 0.0,
+          "caption_scan": {
+            "method": "original_overlays_preserved_no_generated_word_subtitles"
+          },
+          "final_visual": {
+            "evidence": "The frame at 0.00 seconds shows a gameplay scene from a first-person shooter game, with a facecam panel above the gameplay. The gameplay includes a building interior with windows, a map, and chat visible. The player is holding a weapon, and",
+            "event_retained": true,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "composition_quality": "usable",
+            "caption_quality": "readable_title_only",
+            "composition_usable": true,
+            "legible_subtitles": false,
+            "legible_title": true,
+            "browser_chrome": false,
+            "nested_rebroadcast": false
+          },
+          "final_timestamps": [
+            0.0,
+            14.933,
+            29.866
+          ],
+          "final_frame_hashes": [
+            "34a5736f15c386eae3ab1bf2437cb69db8dab463c3b665e13307b72c2e4925ed",
+            "fd4a51908334d49d478a9293a2f5d55aa7065fb674212b048ccabbffe2e96d2b",
+            "9591f189f52c18496fb2ce203986ce6276d1caee811d9bfa39bd05ea73302a79"
+          ],
+          "decoded_full_video": true,
+          "media_sha256": "12bc79e00966469cf7ed5fadb2090a894628598ac3b128cd01fac45c20caaa6f",
+          "transcript_sha256": "06189a4f5f5ada5e964135910d6d989e822b3c6eed34a0ac8f73749a780999bc"
+        },
+        "checks": {
+          "clip_selection": {
+            "result": "pass",
+            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
+          },
+          "frame_composition": {
+            "result": "pass",
+            "evidence": "The frame at 0.00 seconds shows a gameplay scene from a first-person shooter game, with a facecam panel above the gameplay. The gameplay includes a building interior with windows, a map, and chat visible. The player is holding a weapon, and"
+          },
+          "caption_rendering": {
+            "result": "pass",
+            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
+          },
+          "audio_track": {
+            "result": "pass",
+            "evidence": "Decoded full audio; RMS 0.0211, clipping fraction 0.00000. No human listening claim."
+          },
+          "gaming_context": {
+            "result": "pass",
+            "evidence": "Actual sampled gameplay and source metadata checked."
+          }
+        }
+      },
+      "review_assets": {
+        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/trymacs-2384250813-12bc79e00966-review.zip"
+      }
+    }
+  ],
   "attempts": [
     {
       "clip_id": "2168757951",

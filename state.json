@@ -1,6 +1,144 @@
 {
   "version": 1,
-  "queue": [],
+  "queue": [
+    {
+      "clip_id": "1791475523",
+      "clip_slug": "TardyLitigiousGrassHassaanChop-uM6zTx1s2QNn7avd",
+      "streamer": "livewithmelina",
+      "source_url": "https://www.twitch.tv/livewithmelina/clip/TardyLitigiousGrassHassaanChop-uM6zTx1s2QNn7avd",
+      "original_title": "schön unter druck...FAIL",
+      "hook": "schön unter druck...FAIL",
+      "caption": "schön unter druck...FAIL\n#gaming #fortnite #twitchclips #livewithmelina #gamer",
+      "views_at_selection": 183,
+      "original_duration": 25.0,
+      "original_created_at": "2026-12-25T13:08:16Z",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/livewithmelina-1791475523-fc498999446b.mp4",
+      "transcript_subtitles": false,
+      "created_at": "2026-12-25T22:48:48Z",
+      "status": "ready_tiktok14",
+      "delivery_route": "github14",
+      "rights_status": "user_declared_source_list",
+      "video_review_status": "automated_media_evidence_passed",
+      "editing_status": "rendered_9x16_title_only",
+      "subtitle_verified": false,
+      "sha256": "fc498999446b786a96886c2342ab8c32c8b60c55a2d5b41d19b4c80c5e67c043",
+      "category": "Fortnite",
+      "transcript_sha256": "4258052d4dbd93080daeba79c7f0219b9dcc7d4ddf7cda3d7d2b06d524edac36",
+      "asr_requires_correction": true,
+      "source_sha256": "010ace2e92e0853ed6fa0d44285aee11748eca3a2cecd2b8b633a82fdeb321a8",
+      "media_review": {
+        "version": 3,
+        "decision": "approved",
+        "method": "automated_local_models",
+        "reviewer": "local-model-review-v2",
+        "reviewed_at": "2026-12-25T22:48:48.947638+00:00",
+        "media_sha256": "fc498999446b786a96886c2342ab8c32c8b60c55a2d5b41d19b4c80c5e67c043",
+        "transcript_sha256": "4258052d4dbd93080daeba79c7f0219b9dcc7d4ddf7cda3d7d2b06d524edac36",
+        "source_sha256": "010ace2e92e0853ed6fa0d44285aee11748eca3a2cecd2b8b633a82fdeb321a8",
+        "evidence_sha256": "7444c0b84d994a12e5443d8742431323ad61f12277d7d705ca85f3f38fb18d0c",
+        "evidence": {
+          "quality_policy": "ranked_practical_v1",
+          "review_method": "sampled_frames_and_full_decode",
+          "source_sha256": "010ace2e92e0853ed6fa0d44285aee11748eca3a2cecd2b8b633a82fdeb321a8",
+          "reviewed_source_sha256": "010ace2e92e0853ed6fa0d44285aee11748eca3a2cecd2b8b633a82fdeb321a8",
+          "duration": 25.301,
+          "timestamps": [
+            0.0,
+            12.575,
+            25.151
+          ],
+          "source_frame_hashes": [
+            "3c13ebb4571e96ca353c5440526eaff5ef3859e12f6bdba09909fed050c856f3",
+            "8df03c701ad3766cbea78ca702782a806a7d0f50d44907bd0b5187d711b43dcb",
+            "dc9bfa173a09794f6c5af6137c5f6d9afef2e454ff3165c26874a1d30046d3a6"
+          ],
+          "headline": "schön unter druck...FAIL",
+          "source_visual": {
+            "gameplay_visible": true,
+            "complete_payoff": false,
+            "standalone_understandable": false,
+            "safe_for_general_audience": true,
+            "sustained_watchability": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "caption_kind": "game_hud_or_chat_only",
+            "layout_evidence": "A face camera in the top-left corner shows a streamer, while the main view is gameplay from Fortnite with a dog companion and HUD elements visible. The streamer's face is visible, indicating a direct game capture with a ",
+            "game_name": "Fortnite",
+            "hook_score": 1,
+            "payoff_score": 1,
+            "setup": "A player is riding a white, fluffy creature in a snowy landscape with a dog companion, moving through the game environment.",
+            "payoff": "The player is moving through the game environment, but there is no clear outcome or payoff visible in the frames provided. The player is not engaged in any specific action that results in a clear outcome, such as winning",
+            "payoff_timestamp": 0.0,
+            "browser_chrome": false,
+            "nested_rebroadcast": false,
+            "existing_captions": false,
+            "frame_problem": "none"
+          },
+          "caption_mode": "title_only",
+          "rendered_word_count": 0,
+          "asr_used": false,
+          "primary_model": null,
+          "secondary_model": null,
+          "vision_model": "qwen3-vl-4b-q4km",
+          "transcript_distance": null,
+          "audio_rms": 0.0435978570447485,
+          "clipped_fraction": 0.0,
+          "caption_scan": {
+            "method": "original_overlays_preserved_no_generated_word_subtitles"
+          },
+          "final_visual": {
+            "evidence": "The frames show a Fortnite gameplay session with a facecam panel above the gameplay, which is a common edited gaming layout. The game environment is snowy, and the player is riding a white, fluffy creature with a dog companion. The HUD and ",
+            "event_retained": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "composition_quality": "usable",
+            "caption_quality": "readable_title_only",
+            "composition_usable": true,
+            "legible_subtitles": false,
+            "legible_title": true,
+            "browser_chrome": false,
+            "nested_rebroadcast": false
+          },
+          "final_timestamps": [
+            0.0,
+            12.575,
+            25.151
+          ],
+          "final_frame_hashes": [
+            "50be542a4e415fc3e4c4038ba4150e7604ee05cb7d92fbbf566d86ee673d909d",
+            "3c4fae23d8b170f83190edf349b2d943edc3968c72c7212015a10b49b59e949c",
+            "c63e83940d0e765996f71ead03b55c859ebfcea37f82a6a3a43621e8a94c7cbe"
+          ],
+          "decoded_full_video": true,
+          "media_sha256": "fc498999446b786a96886c2342ab8c32c8b60c55a2d5b41d19b4c80c5e67c043",
+          "transcript_sha256": "4258052d4dbd93080daeba79c7f0219b9dcc7d4ddf7cda3d7d2b06d524edac36"
+        },
+        "checks": {
+          "clip_selection": {
+            "result": "pass",
+            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
+          },
+          "frame_composition": {
+            "result": "pass",
+            "evidence": "The frames show a Fortnite gameplay session with a facecam panel above the gameplay, which is a common edited gaming layout. The game environment is snowy, and the player is riding a white, fluffy creature with a dog companion. The HUD and "
+          },
+          "caption_rendering": {
+            "result": "pass",
+            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
+          },
+          "audio_track": {
+            "result": "pass",
+            "evidence": "Decoded full audio; RMS 0.0436, clipping fraction 0.00000. No human listening claim."
+          },
+          "gaming_context": {
+            "result": "pass",
+            "evidence": "Actual sampled gameplay and source metadata checked."
+          }
+        }
+      },
+      "review_assets": {
+        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/livewithmelina-1791475523-fc498999446b-review.zip"
+      }
+    }
+  ],
   "attempts": [
     {
       "clip_id": "2168757951",

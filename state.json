@@ -253,33 +253,6 @@
   },
   "rejected": [
     {
-      "clip_id": "1571167500",
-      "clip_slug": "IncredulousOddSowBIRB-4El0LyiWI2APDgq_",
-      "streamer": "marli",
-      "source_url": "https://www.twitch.tv/marli/clip/IncredulousOddSowBIRB-4El0LyiWI2APDgq_",
-      "status": "quality_rejected",
-      "created_at": "2026-12-18T21:54:45Z",
-      "reason": "qa_visual_gameplay_visible"
-    },
-    {
-      "clip_id": "2774728396",
-      "clip_slug": "VictoriousAbstruseCobblerDAESuppy-hw8DqBdcd4n4fu2i",
-      "streamer": "marli",
-      "source_url": "https://www.twitch.tv/marli/clip/VictoriousAbstruseCobblerDAESuppy-hw8DqBdcd4n4fu2i",
-      "status": "quality_rejected",
-      "created_at": "2026-12-18T21:54:45Z",
-      "reason": "qa_visual_gameplay_visible"
-    },
-    {
-      "clip_id": "23610552",
-      "clip_slug": "BashfulAwkwardOpossumCeilingCat-5dNHGVNkWrTqmRXK",
-      "streamer": "marli",
-      "source_url": "https://www.twitch.tv/marli/clip/BashfulAwkwardOpossumCeilingCat-5dNHGVNkWrTqmRXK",
-      "status": "quality_rejected",
-      "created_at": "2026-12-18T21:54:45Z",
-      "reason": "qa_visual_gameplay_visible"
-    },
-    {
       "clip_id": "362484527",
       "clip_slug": "CorrectShakingDragonflyResidentSleeper-jepUY0M-2-B21FZm",
       "streamer": "marli",
@@ -412,6 +385,7 @@
     "1551545264",
     "1556098824",
     "1563121297",
+    "1571167500",
     "1590452140",
     "1605390686",
     "1605463664",
@@ -478,6 +452,7 @@
     "2347242600",
     "2347967859",
     "2358373323",
+    "23610552",
     "2368221232",
     "2380826220",
     "239312953",
@@ -519,6 +494,7 @@
     "2711270633",
     "2723305770",
     "2729527805",
+    "2774728396",
     "2790380175",
     "2805096659",
     "2806784004",
@@ -699,5 +675,5 @@
     "947863308",
     "968551733"
   ],
-  "archived_rejected_count": 98
+  "archived_rejected_count": 101
 }

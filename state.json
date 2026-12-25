@@ -3,24 +3,6 @@
   "queue": [],
   "attempts": [
     {
-      "clip_id": "3602656489",
-      "reserved_at": "2026-12-18T15:54:27Z",
-      "streamer": "naguura",
-      "sha256": "2a237cef952ebab907f76b6d420b2eb11457ecd4d6d4c0cfc5862f0200375d67",
-      "source_sha256": "a0f76cad49151ce20b9caf2b90f593ce94d5dce74b0babe35fd48264f7448fdb",
-      "status": "verified_public",
-      "asset_title": "tiktok14-3602656489-2a237cef952e.mp4",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/naguura-3602656489-2a237cef952e.mp4",
-      "clip_slug": "AggressiveSingleSpindleTriHard-5OssnpmGyGCTt7M_",
-      "original_created_at": "2026-12-18T11:34:56Z",
-      "source_deadline": "2026-12-21T11:34:56Z",
-      "buffer_post_id": "6b255735a03edf1240c34f5c",
-      "last_reconcile_at": "2026-12-18T15:58:06Z",
-      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7720673046297840929",
-      "sent_at": "2026-12-18T15:56:12Z",
-      "verified_at": "2026-12-18T15:58:07Z"
-    },
-    {
       "clip_id": "2168757951",
       "reserved_at": "2026-12-19T15:07:59Z",
       "streamer": "letshugotv",
@@ -254,15 +236,6 @@
   },
   "rejected": [
     {
-      "clip_id": "250086279",
-      "clip_slug": "GentleSparklingYakinikuTheTarFu-0yXeL_wDfR7h1m-g",
-      "streamer": "naguura",
-      "source_url": "https://www.twitch.tv/naguura/clip/GentleSparklingYakinikuTheTarFu-0yXeL_wDfR7h1m-g",
-      "status": "quality_rejected",
-      "created_at": "2026-12-18T15:45:10Z",
-      "reason": "qa_visual_gameplay_visible"
-    },
-    {
       "clip_id": "1571167500",
       "clip_slug": "IncredulousOddSowBIRB-4El0LyiWI2APDgq_",
       "streamer": "marli",
@@ -363,7 +336,7 @@
   ],
   "last_prepare_hour": "2026-12-24T22",
   "last_prefetch_hour": "2026-11-03T13",
-  "archived_verified_count": 244,
+  "archived_verified_count": 245,
   "used_ids": [
     "1001913153",
     "1008150185",
@@ -501,6 +474,7 @@
     "2464005441",
     "2481694892",
     "2484613252",
+    "250086279",
     "2514639811",
     "2518336186",
     "2524408890",
@@ -596,6 +570,7 @@
     "3557848647",
     "3575352504",
     "3577421874",
+    "3602656489",
     "3604136301",
     "3621120819",
     "3633553876",
@@ -707,5 +682,5 @@
     "947863308",
     "968551733"
   ],
-  "archived_rejected_count": 97
+  "archived_rejected_count": 98
 }

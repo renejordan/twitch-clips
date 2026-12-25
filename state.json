@@ -304,26 +304,26 @@
     }
   ],
   "last_production": {
-    "at": "2026-12-25T16:31:02Z",
+    "at": "2026-12-25T22:48:48Z",
     "result": "ready",
     "counts": {
       "listing_requested": 100,
       "listing_ok": 100,
-      "listing_age_prefilter": 783,
-      "discovered": 700,
-      "listing_duration_prefilter": 55,
-      "metadata_requested": 694,
-      "gaming_category_not_verified": 587,
-      "qualified_metadata": 98,
+      "listing_age_prefilter": 790,
+      "discovered": 741,
+      "listing_duration_prefilter": 42,
+      "metadata_requested": 734,
+      "gaming_category_not_verified": 602,
+      "qualified_metadata": 123,
       "title_too_short": 9,
       "download_attempted": 1,
       "render_attempted": 1,
       "render_ok": 1
     },
     "candidate": {
-      "clip_id": "2384250813",
-      "clip_slug": "AgileUnsightlyAdminBCWarrior-RWrfkDe6M338vmil",
-      "streamer": "trymacs"
+      "clip_id": "1791475523",
+      "clip_slug": "TardyLitigiousGrassHassaanChop-uM6zTx1s2QNn7avd",
+      "streamer": "livewithmelina"
     }
   },
   "prepare_scans": {
@@ -462,7 +462,7 @@
       "reason": "unsupported_title_glyph"
     }
   ],
-  "last_prepare_hour": "2026-12-25T16",
+  "last_prepare_hour": "2026-12-25T22",
   "last_prefetch_hour": "2026-11-03T13",
   "archived_verified_count": 245,
   "used_ids": [

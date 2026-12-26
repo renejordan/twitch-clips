@@ -301,6 +301,19 @@
       "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7723640549449665831",
       "sent_at": "2026-12-26T15:51:35Z",
       "verified_at": "2026-12-26T15:56:47Z"
+    },
+    {
+      "clip_id": "1152763264",
+      "reserved_at": "2026-12-26T21:51:57Z",
+      "streamer": "letshugotv",
+      "sha256": "0dbb7faa835b2ed6012c2685365cdbebd3640b6dc5e22b4387d77c405d66722b",
+      "source_sha256": "e00fb2030d894b0e9821c9989d907c28913349aebb3e4d17b7323a8ae8a24a22",
+      "status": "reserved",
+      "asset_title": "tiktok14-1152763264-0dbb7faa835b.mp4",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/letshugotv-1152763264-0dbb7faa835b.mp4",
+      "clip_slug": "GoodPlausibleCatArgieB8-ff_VT8aAwlcm8ERJ",
+      "original_created_at": "2026-12-26T17:23:51Z",
+      "source_deadline": "2026-12-29T17:23:51Z"
     }
   ],
   "last_production": {

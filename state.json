@@ -301,6 +301,19 @@
       "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7723379505724689703",
       "sent_at": "2026-12-25T22:58:34Z",
       "verified_at": "2026-12-25T23:13:48Z"
+    },
+    {
+      "clip_id": "2398111639",
+      "reserved_at": "2026-12-26T15:49:49Z",
+      "streamer": "tolkin",
+      "sha256": "0b99ce625b9c5308e4b670b415a77fc21ba1c06e5fc3b01c2e96706dc5af5c7d",
+      "source_sha256": "5938bb7a436deacafae581fbab8ff1265165af61c39c6357de28a9530fc32638",
+      "status": "reserved",
+      "asset_title": "tiktok14-2398111639-0b99ce625b9c.mp4",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/tolkin-2398111639-0b99ce625b9c.mp4",
+      "clip_slug": "GorgeousAbrasiveCrabDatSheffy-UeekG6h_LixHfKcQ",
+      "original_created_at": "2026-12-25T17:30:39Z",
+      "source_deadline": "2026-12-28T17:30:39Z"
     }
   ],
   "last_production": {

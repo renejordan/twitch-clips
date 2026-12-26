@@ -1,144 +1,6 @@
 {
   "version": 1,
-  "queue": [
-    {
-      "clip_id": "2398111639",
-      "clip_slug": "GorgeousAbrasiveCrabDatSheffy-UeekG6h_LixHfKcQ",
-      "streamer": "tolkin",
-      "source_url": "https://www.twitch.tv/tolkin/clip/GorgeousAbrasiveCrabDatSheffy-UeekG6h_LixHfKcQ",
-      "original_title": "Clip by inStreamly",
-      "hook": "Clip by inStreamly",
-      "caption": "Clip by inStreamly\n#gaming #leagueoflegends #twitchclips #tolkin #gamer",
-      "views_at_selection": 336,
-      "original_duration": 25.0,
-      "original_created_at": "2026-12-25T17:30:39Z",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/tolkin-2398111639-0b99ce625b9c.mp4",
-      "transcript_subtitles": false,
-      "created_at": "2026-12-26T15:41:48Z",
-      "status": "ready_tiktok14",
-      "delivery_route": "github14",
-      "rights_status": "user_declared_source_list",
-      "video_review_status": "automated_media_evidence_passed",
-      "editing_status": "rendered_9x16_title_only",
-      "subtitle_verified": false,
-      "sha256": "0b99ce625b9c5308e4b670b415a77fc21ba1c06e5fc3b01c2e96706dc5af5c7d",
-      "category": "League of Legends",
-      "transcript_sha256": "d3c89b070520ee5eec6aa8052b7f0dc4250b37fb0d26a830c81754cd2231c632",
-      "asr_requires_correction": true,
-      "source_sha256": "5938bb7a436deacafae581fbab8ff1265165af61c39c6357de28a9530fc32638",
-      "media_review": {
-        "version": 3,
-        "decision": "approved",
-        "method": "automated_local_models",
-        "reviewer": "local-model-review-v2",
-        "reviewed_at": "2026-12-26T15:41:48.474246+00:00",
-        "media_sha256": "0b99ce625b9c5308e4b670b415a77fc21ba1c06e5fc3b01c2e96706dc5af5c7d",
-        "transcript_sha256": "d3c89b070520ee5eec6aa8052b7f0dc4250b37fb0d26a830c81754cd2231c632",
-        "source_sha256": "5938bb7a436deacafae581fbab8ff1265165af61c39c6357de28a9530fc32638",
-        "evidence_sha256": "e75a4c19ba478d32d65506a7150aac2d06512d57ebda350182a4df4f71f87d60",
-        "evidence": {
-          "quality_policy": "ranked_practical_v1",
-          "review_method": "sampled_frames_and_full_decode",
-          "source_sha256": "5938bb7a436deacafae581fbab8ff1265165af61c39c6357de28a9530fc32638",
-          "reviewed_source_sha256": "5938bb7a436deacafae581fbab8ff1265165af61c39c6357de28a9530fc32638",
-          "duration": 25.002,
-          "timestamps": [
-            0.0,
-            12.426,
-            24.852
-          ],
-          "source_frame_hashes": [
-            "572cfcd16d17dc8305b4b18bd885651c77777a430e6b9c58a8b220bf6aeb841e",
-            "63ed39fb0632374c4eefdcf4632c536fe9df01918091beea0f03a50ec6509175",
-            "7d7db3bff1c60a3a4054bed5c40e98f4c9ec04bf01f6a6b918adfed8011b23f5"
-          ],
-          "headline": "Clip by inStreamly",
-          "source_visual": {
-            "gameplay_visible": true,
-            "complete_payoff": false,
-            "standalone_understandable": false,
-            "safe_for_general_audience": true,
-            "sustained_watchability": false,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "caption_kind": "game_hud_or_chat_only",
-            "layout_evidence": "Face camera visible in corner, game UI with champion selection and chat overlay, no browser or desktop window borders visible",
-            "game_name": "League of Legends",
-            "hook_score": 1,
-            "payoff_score": 1,
-            "setup": "Player selects champion, bans, waits for enemy team",
-            "payoff": "No visible outcome or reaction from gameplay or player",
-            "payoff_timestamp": 0.0,
-            "browser_chrome": false,
-            "nested_rebroadcast": false,
-            "existing_captions": false,
-            "frame_problem": "none"
-          },
-          "caption_mode": "title_only",
-          "rendered_word_count": 0,
-          "asr_used": false,
-          "primary_model": null,
-          "secondary_model": null,
-          "vision_model": "qwen3-vl-4b-q4km",
-          "transcript_distance": null,
-          "audio_rms": 0.06513281447766657,
-          "clipped_fraction": 0.0,
-          "caption_scan": {
-            "method": "original_overlays_preserved_no_generated_word_subtitles"
-          },
-          "final_visual": {
-            "evidence": "The frame at 0.00 seconds shows a game menu with 'PICK YOUR CHAMPION!' visible, indicating the player is selecting a champion. At 12.43 seconds, the screen displays 'BAN A CHAMPION!' with a list of champions, confirming the ban phase. At 24",
-            "event_retained": true,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "composition_quality": "usable",
-            "caption_quality": "readable_title_only",
-            "composition_usable": true,
-            "legible_subtitles": false,
-            "legible_title": true,
-            "browser_chrome": false,
-            "nested_rebroadcast": false
-          },
-          "final_timestamps": [
-            0.0,
-            12.426,
-            24.852
-          ],
-          "final_frame_hashes": [
-            "61579790322483ac395ce881335ce3f58a24fca740d5b3c67d70c8927da72d92",
-            "65ee8dc74dced4dbedbeab65b86d26123acf46e9bc8ca743359976ab9a77eb3e",
-            "50587b2ed2172e74befa2694d297f936275cef8d0357fb11b14a3456342629e5"
-          ],
-          "decoded_full_video": true,
-          "media_sha256": "0b99ce625b9c5308e4b670b415a77fc21ba1c06e5fc3b01c2e96706dc5af5c7d",
-          "transcript_sha256": "d3c89b070520ee5eec6aa8052b7f0dc4250b37fb0d26a830c81754cd2231c632"
-        },
-        "checks": {
-          "clip_selection": {
-            "result": "pass",
-            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
-          },
-          "frame_composition": {
-            "result": "pass",
-            "evidence": "The frame at 0.00 seconds shows a game menu with 'PICK YOUR CHAMPION!' visible, indicating the player is selecting a champion. At 12.43 seconds, the screen displays 'BAN A CHAMPION!' with a list of champions, confirming the ban phase. At 24"
-          },
-          "caption_rendering": {
-            "result": "pass",
-            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
-          },
-          "audio_track": {
-            "result": "pass",
-            "evidence": "Decoded full audio; RMS 0.0651, clipping fraction 0.00000. No human listening claim."
-          },
-          "gaming_context": {
-            "result": "pass",
-            "evidence": "Actual sampled gameplay and source metadata checked."
-          }
-        }
-      },
-      "review_assets": {
-        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/tolkin-2398111639-0b99ce625b9c-review.zip"
-      }
-    }
-  ],
+  "queue": [],
   "attempts": [
     {
       "clip_id": "747493926",
@@ -308,14 +170,17 @@
       "streamer": "tolkin",
       "sha256": "0b99ce625b9c5308e4b670b415a77fc21ba1c06e5fc3b01c2e96706dc5af5c7d",
       "source_sha256": "5938bb7a436deacafae581fbab8ff1265165af61c39c6357de28a9530fc32638",
-      "status": "pending",
+      "status": "verified_public",
       "asset_title": "tiktok14-2398111639-0b99ce625b9c.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/tolkin-2398111639-0b99ce625b9c.mp4",
       "clip_slug": "GorgeousAbrasiveCrabDatSheffy-UeekG6h_LixHfKcQ",
       "original_created_at": "2026-12-25T17:30:39Z",
       "source_deadline": "2026-12-28T17:30:39Z",
       "buffer_post_id": "6b2fe21f2b0a8710745268b8",
-      "last_reconcile_at": "2026-12-26T15:56:46Z"
+      "last_reconcile_at": "2026-12-26T15:56:46Z",
+      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7723640549449665831",
+      "sent_at": "2026-12-26T15:51:35Z",
+      "verified_at": "2026-12-26T15:56:47Z"
     }
   ],
   "last_production": {

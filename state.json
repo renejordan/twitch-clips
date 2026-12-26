@@ -3,24 +3,6 @@
   "queue": [],
   "attempts": [
     {
-      "clip_id": "747493926",
-      "reserved_at": "2026-12-19T19:15:51Z",
-      "streamer": "letshugotv",
-      "sha256": "7af2cd8c9f476628b135d6e4b40adcd6516667df9755a06a3f022a717e21c507",
-      "source_sha256": "8303f0e7b2c65ca192e4db478dcd6e3ce2c41fd9e262cf553969e2400da76c02",
-      "status": "verified_public",
-      "asset_title": "tiktok14-747493926-7af2cd8c9f47.mp4",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/letshugotv-747493926-7af2cd8c9f47.mp4",
-      "clip_slug": "MiniaturePowerfulCucumberBlargNaut-dYLOP1juKw4Wd1A2",
-      "original_created_at": "2026-12-18T21:00:26Z",
-      "source_deadline": "2026-12-21T21:00:26Z",
-      "buffer_post_id": "6b26d7ea8853afb10be00d3e",
-      "last_reconcile_at": "2026-12-19T19:22:23Z",
-      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7721096069223894311",
-      "sent_at": "2026-12-19T19:17:37Z",
-      "verified_at": "2026-12-19T19:22:24Z"
-    },
-    {
       "clip_id": "4037049132",
       "reserved_at": "2026-12-20T15:19:52Z",
       "streamer": "agurin",
@@ -272,24 +254,6 @@
   },
   "rejected": [
     {
-      "clip_id": "3885590117",
-      "clip_slug": "SpikyKnottyGarlicBlargNaut-I3Xn4CmUtS2s9Vtb",
-      "streamer": "letshugotv",
-      "source_url": "https://www.twitch.tv/letshugotv/clip/SpikyKnottyGarlicBlargNaut-I3Xn4CmUtS2s9Vtb",
-      "status": "quality_rejected",
-      "created_at": "2026-12-19T19:06:45Z",
-      "reason": "qa_duration_invalid"
-    },
-    {
-      "clip_id": "4076082362",
-      "clip_slug": "MildKitschyPeafowlOpieOP-igYOqbnMjY6nNwwD",
-      "streamer": "eliasn97",
-      "source_url": "https://www.twitch.tv/eliasn97/clip/MildKitschyPeafowlOpieOP-igYOqbnMjY6nNwwD",
-      "status": "quality_rejected",
-      "created_at": "2026-12-19T19:06:45Z",
-      "reason": "qa_visual_gameplay_visible"
-    },
-    {
       "clip_id": "2739295422",
       "clip_slug": "EndearingFinePassionfruitSaltBae-RqF4iud06waRV6zL",
       "streamer": "krokoboss",
@@ -354,7 +318,7 @@
   ],
   "last_prepare_hour": "2026-12-26T15",
   "last_prefetch_hour": "2026-11-03T13",
-  "archived_verified_count": 246,
+  "archived_verified_count": 247,
   "used_ids": [
     "1001913153",
     "1008150185",
@@ -625,6 +589,7 @@
     "3858506260",
     "385959500",
     "3868891162",
+    "3885590117",
     "3897978630",
     "3915368290",
     "3917217353",
@@ -640,6 +605,7 @@
     "4039029595",
     "4043106256",
     "4061971143",
+    "4076082362",
     "4085047648",
     "4087692904",
     "4108530673",
@@ -686,6 +652,7 @@
     "722767312",
     "744502353",
     "746575387",
+    "747493926",
     "761785150",
     "781900318",
     "795733605",
@@ -705,5 +672,5 @@
     "947863308",
     "968551733"
   ],
-  "archived_rejected_count": 102
+  "archived_rejected_count": 104
 }

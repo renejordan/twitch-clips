@@ -304,26 +304,27 @@
     }
   ],
   "last_production": {
-    "at": "2026-12-25T22:48:48Z",
+    "at": "2026-12-26T15:41:48Z",
     "result": "ready",
     "counts": {
       "listing_requested": 100,
       "listing_ok": 100,
-      "listing_age_prefilter": 790,
-      "discovered": 741,
-      "listing_duration_prefilter": 42,
-      "metadata_requested": 734,
-      "gaming_category_not_verified": 602,
-      "qualified_metadata": 123,
-      "title_too_short": 9,
-      "download_attempted": 1,
-      "render_attempted": 1,
+      "listing_duration_prefilter": 40,
+      "listing_age_prefilter": 825,
+      "discovered": 659,
+      "metadata_requested": 653,
+      "gaming_category_not_verified": 489,
+      "qualified_metadata": 154,
+      "title_too_short": 10,
+      "download_attempted": 3,
+      "render_attempted": 3,
+      "qa_visual_gameplay_visible": 2,
       "render_ok": 1
     },
     "candidate": {
-      "clip_id": "1791475523",
-      "clip_slug": "TardyLitigiousGrassHassaanChop-uM6zTx1s2QNn7avd",
-      "streamer": "livewithmelina"
+      "clip_id": "2398111639",
+      "clip_slug": "GorgeousAbrasiveCrabDatSheffy-UeekG6h_LixHfKcQ",
+      "streamer": "tolkin"
     }
   },
   "prepare_scans": {
@@ -471,7 +472,7 @@
       "reason": "unsupported_title_glyph"
     }
   ],
-  "last_prepare_hour": "2026-12-25T22",
+  "last_prepare_hour": "2026-12-26T15",
   "last_prefetch_hour": "2026-11-03T13",
   "archived_verified_count": 246,
   "used_ids": [

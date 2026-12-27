@@ -308,12 +308,13 @@
       "streamer": "noway4u_sir",
       "sha256": "8eb650d14756dcc1749c69b312306971ebcfc616578660b8bfe53d3f087453f5",
       "source_sha256": "512f7568b28a45162ab79ed02f856125ce39d7f8d96a9bbb9f1a65a1f8d78cbc",
-      "status": "reserved",
+      "status": "pending",
       "asset_title": "tiktok14-2347413091-8eb650d14756.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/noway4u_sir-2347413091-8eb650d14756.mp4",
       "clip_slug": "WanderingAmazingAnteaterSoonerLater-fLtUlUiSR6nTZsfr",
       "original_created_at": "2026-12-26T19:33:00Z",
-      "source_deadline": "2026-12-29T19:33:00Z"
+      "source_deadline": "2026-12-29T19:33:00Z",
+      "buffer_post_id": "6b3138c5463a1e3678720d3a"
     }
   ],
   "last_production": {

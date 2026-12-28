@@ -1,144 +1,6 @@
 {
   "version": 1,
-  "queue": [
-    {
-      "clip_id": "145023866",
-      "clip_slug": "InspiringHardPeppermintDatBoi-JKxz0uJ_jqwidlEq",
-      "streamer": "noway4u_sir",
-      "source_url": "https://www.twitch.tv/noway4u_sir/clip/InspiringHardPeppermintDatBoi-JKxz0uJ_jqwidlEq",
-      "original_title": "einfach caps geflamet",
-      "hook": "einfach caps geflamet",
-      "caption": "einfach caps geflamet\n#gaming #leagueoflegends #twitchclips #noway4u_sir #gamer",
-      "views_at_selection": 180,
-      "original_duration": 40.0,
-      "original_created_at": "2026-12-27T21:46:53Z",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/noway4u_sir-145023866-1d1c74879f87.mp4",
-      "transcript_subtitles": false,
-      "created_at": "2026-12-27T22:57:01Z",
-      "status": "ready_tiktok14",
-      "delivery_route": "github14",
-      "rights_status": "user_declared_source_list",
-      "video_review_status": "automated_media_evidence_passed",
-      "editing_status": "rendered_9x16_title_only",
-      "subtitle_verified": false,
-      "sha256": "1d1c74879f87bf309585624651d1efc5c1853b0d86bfb95d9fa75a4ed4de2ed2",
-      "category": "League of Legends",
-      "transcript_sha256": "e7a432f3cbcb83970a69ec2417c5c12cc061138b88ad5383ff9267f9d8bb63d3",
-      "asr_requires_correction": true,
-      "source_sha256": "37d22dda0ecde5c45007a18947c6c18b4c081120a8af61ac0cc9e35c18654d2e",
-      "media_review": {
-        "version": 3,
-        "decision": "approved",
-        "method": "automated_local_models",
-        "reviewer": "local-model-review-v2",
-        "reviewed_at": "2026-12-27T22:57:01.280280+00:00",
-        "media_sha256": "1d1c74879f87bf309585624651d1efc5c1853b0d86bfb95d9fa75a4ed4de2ed2",
-        "transcript_sha256": "e7a432f3cbcb83970a69ec2417c5c12cc061138b88ad5383ff9267f9d8bb63d3",
-        "source_sha256": "37d22dda0ecde5c45007a18947c6c18b4c081120a8af61ac0cc9e35c18654d2e",
-        "evidence_sha256": "24763491e897e82653ceea4e8b78b98899572d78e0ec556e776cb940d6edbfca",
-        "evidence": {
-          "quality_policy": "ranked_practical_v1",
-          "review_method": "sampled_frames_and_full_decode",
-          "source_sha256": "37d22dda0ecde5c45007a18947c6c18b4c081120a8af61ac0cc9e35c18654d2e",
-          "reviewed_source_sha256": "37d22dda0ecde5c45007a18947c6c18b4c081120a8af61ac0cc9e35c18654d2e",
-          "duration": 40.683333,
-          "timestamps": [
-            0.0,
-            20.267,
-            40.533
-          ],
-          "source_frame_hashes": [
-            "d7774ee8373909b913b595573550dc6d6c5326c17d485d3e2fe042770994a0f4",
-            "a50b1b25430d261b474f3ab251d8eea5685a50890e0aa83aa7a76190bbc8e5a0",
-            "9db79210196ad9663a13fb8e930fea6b580122547c367bc0cf7fc6eb29ea5d2d"
-          ],
-          "headline": "einfach caps geflamet",
-          "source_visual": {
-            "gameplay_visible": true,
-            "complete_payoff": false,
-            "standalone_understandable": false,
-            "safe_for_general_audience": true,
-            "sustained_watchability": false,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "caption_kind": "game_hud_or_chat_only",
-            "layout_evidence": "A face camera in a corner over gameplay is visible, with a Christmas tree and animated character in the background. The game is visible on a monitor with a 'Honor Player' screen and a 'Victory' screen, indicating a game.",
-            "game_name": "League of Legends",
-            "hook_score": 1,
-            "payoff_score": 1,
-            "setup": "A player is seen in a face camera, with a Christmas tree and animated character in the background. The game is visible on a monitor with a 'Honor Player' screen and a 'Victory' screen, indicating a game.",
-            "payoff": "The player is seen in a face camera, with a Christmas tree and animated character in the background. The game is visible on a monitor with a 'Honor Player' screen and a 'Victory' screen, indicating a game.",
-            "payoff_timestamp": 0.0,
-            "browser_chrome": false,
-            "nested_rebroadcast": false,
-            "existing_captions": false,
-            "frame_problem": "none"
-          },
-          "caption_mode": "title_only",
-          "rendered_word_count": 0,
-          "asr_used": false,
-          "primary_model": null,
-          "secondary_model": null,
-          "vision_model": "qwen3-vl-4b-q4km",
-          "transcript_distance": null,
-          "audio_rms": 0.0263360048551722,
-          "clipped_fraction": 0.0,
-          "caption_scan": {
-            "method": "original_overlays_preserved_no_generated_word_subtitles"
-          },
-          "final_visual": {
-            "evidence": "The frame at 0.00 seconds shows a wide view of a gaming setup with a facecam panel in the bottom right corner, a Christmas tree on the left, and a monitor displaying a game menu with character portraits. The text 'einfach caps geflamet' is叠",
-            "event_retained": true,
-            "capture_layout": "direct_game_capture_with_facecam",
-            "composition_quality": "usable",
-            "caption_quality": "readable_title_only",
-            "composition_usable": true,
-            "legible_subtitles": false,
-            "legible_title": true,
-            "browser_chrome": false,
-            "nested_rebroadcast": false
-          },
-          "final_timestamps": [
-            0.0,
-            20.267,
-            40.533
-          ],
-          "final_frame_hashes": [
-            "b296f1d6c5b95958e3aa81784f4d026d1fca01fbdeef0aed0eca36f6e045ab41",
-            "8069f4dcd2c107112586629565e9e3e7addbd6e42ea20967e5e10f5dff9298be",
-            "6ef2524eea873ee7d415cddcc7489b795bb7cdd6aca60be90176152abdc13d8c"
-          ],
-          "decoded_full_video": true,
-          "media_sha256": "1d1c74879f87bf309585624651d1efc5c1853b0d86bfb95d9fa75a4ed4de2ed2",
-          "transcript_sha256": "e7a432f3cbcb83970a69ec2417c5c12cc061138b88ad5383ff9267f9d8bb63d3"
-        },
-        "checks": {
-          "clip_selection": {
-            "result": "pass",
-            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
-          },
-          "frame_composition": {
-            "result": "pass",
-            "evidence": "The frame at 0.00 seconds shows a wide view of a gaming setup with a facecam panel in the bottom right corner, a Christmas tree on the left, and a monitor displaying a game menu with character portraits. The text 'einfach caps geflamet' is叠"
-          },
-          "caption_rendering": {
-            "result": "pass",
-            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
-          },
-          "audio_track": {
-            "result": "pass",
-            "evidence": "Decoded full audio; RMS 0.0263, clipping fraction 0.00000. No human listening claim."
-          },
-          "gaming_context": {
-            "result": "pass",
-            "evidence": "Actual sampled gameplay and source metadata checked."
-          }
-        }
-      },
-      "review_assets": {
-        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/noway4u_sir-145023866-1d1c74879f87-review.zip"
-      }
-    }
-  ],
+  "queue": [],
   "attempts": [
     {
       "clip_id": "3805467639",
@@ -308,14 +170,17 @@
       "streamer": "noway4u_sir",
       "sha256": "1d1c74879f87bf309585624651d1efc5c1853b0d86bfb95d9fa75a4ed4de2ed2",
       "source_sha256": "37d22dda0ecde5c45007a18947c6c18b4c081120a8af61ac0cc9e35c18654d2e",
-      "status": "pending",
+      "status": "verified_public",
       "asset_title": "tiktok14-145023866-1d1c74879f87.mp4",
       "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/noway4u_sir-145023866-1d1c74879f87.mp4",
       "clip_slug": "InspiringHardPeppermintDatBoi-JKxz0uJ_jqwidlEq",
       "original_created_at": "2026-12-27T21:46:53Z",
       "source_deadline": "2026-12-30T21:46:53Z",
       "buffer_post_id": "6b32bf61b3ada3398681d087",
-      "last_reconcile_at": "2026-12-28T20:24:19Z"
+      "last_reconcile_at": "2026-12-28T20:24:19Z",
+      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7724446756129328417",
+      "sent_at": "2026-12-28T20:00:08Z",
+      "verified_at": "2026-12-28T20:24:20Z"
     }
   ],
   "last_production": {

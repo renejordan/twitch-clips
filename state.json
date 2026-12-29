@@ -301,6 +301,19 @@
       "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7724446756129328417",
       "sent_at": "2026-12-28T20:00:08Z",
       "verified_at": "2026-12-28T20:24:20Z"
+    },
+    {
+      "clip_id": "3022663989",
+      "reserved_at": "2026-12-29T17:43:47Z",
+      "streamer": "agurin",
+      "sha256": "3152a92209743b84bbfb0bdbc03f3ced99ddc158d5ab3b0ef10423b803c77878",
+      "source_sha256": "20895eed2fad52598ae2a055955b913125df36810fdbb22809887e43b935875d",
+      "status": "reserved",
+      "asset_title": "tiktok14-3022663989-3152a9220974.mp4",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/agurin-3022663989-3152a9220974.mp4",
+      "clip_slug": "SeductiveTubularCaterpillarNomNom-6mMm7w0mh7dc-s72",
+      "original_created_at": "2026-12-29T01:35:44Z",
+      "source_deadline": "2027-01-01T01:35:44Z"
     }
   ],
   "last_production": {

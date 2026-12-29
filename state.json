@@ -1,6 +1,144 @@
 {
   "version": 1,
-  "queue": [],
+  "queue": [
+    {
+      "clip_id": "3022663989",
+      "clip_slug": "SeductiveTubularCaterpillarNomNom-6mMm7w0mh7dc-s72",
+      "streamer": "agurin",
+      "source_url": "https://www.twitch.tv/agurin/clip/SeductiveTubularCaterpillarNomNom-6mMm7w0mh7dc-s72",
+      "original_title": "inner tarzaned activated",
+      "hook": "inner tarzaned activated",
+      "caption": "inner tarzaned activated\n#gaming #leagueoflegends #twitchclips #agurin #gamer",
+      "views_at_selection": 163,
+      "original_duration": 30.0,
+      "original_created_at": "2026-12-29T01:35:44Z",
+      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/agurin-3022663989-3152a9220974.mp4",
+      "transcript_subtitles": false,
+      "created_at": "2026-12-29T17:34:56Z",
+      "status": "ready_tiktok14",
+      "delivery_route": "github14",
+      "rights_status": "user_declared_source_list",
+      "video_review_status": "automated_media_evidence_passed",
+      "editing_status": "rendered_9x16_title_only",
+      "subtitle_verified": false,
+      "sha256": "3152a92209743b84bbfb0bdbc03f3ced99ddc158d5ab3b0ef10423b803c77878",
+      "category": "League of Legends",
+      "transcript_sha256": "6ce08a7eb30f16badd7e82c6fed5e0ca58dd57a9cafaf1d3b19d1ee3980863bc",
+      "asr_requires_correction": true,
+      "source_sha256": "20895eed2fad52598ae2a055955b913125df36810fdbb22809887e43b935875d",
+      "media_review": {
+        "version": 3,
+        "decision": "approved",
+        "method": "automated_local_models",
+        "reviewer": "local-model-review-v2",
+        "reviewed_at": "2026-12-29T17:34:56.506641+00:00",
+        "media_sha256": "3152a92209743b84bbfb0bdbc03f3ced99ddc158d5ab3b0ef10423b803c77878",
+        "transcript_sha256": "6ce08a7eb30f16badd7e82c6fed5e0ca58dd57a9cafaf1d3b19d1ee3980863bc",
+        "source_sha256": "20895eed2fad52598ae2a055955b913125df36810fdbb22809887e43b935875d",
+        "evidence_sha256": "022b6a0a0646095da28e10640e0ee4b2828659845742c9000ac75a45a5b714e8",
+        "evidence": {
+          "quality_policy": "ranked_practical_v1",
+          "review_method": "sampled_frames_and_full_decode",
+          "source_sha256": "20895eed2fad52598ae2a055955b913125df36810fdbb22809887e43b935875d",
+          "reviewed_source_sha256": "20895eed2fad52598ae2a055955b913125df36810fdbb22809887e43b935875d",
+          "duration": 30.0,
+          "timestamps": [
+            0.0,
+            14.925,
+            29.85
+          ],
+          "source_frame_hashes": [
+            "802de293857c1a6ecdc5f782c6b4b0d01116a85dd494c610816f7f3288a444a4",
+            "4a6084f47a9268d0a0f81fbd774681df0cc415e2fa10d8b89f20b73d4db4fb19",
+            "f6e25360dc22ea2f7a054391a9eb6bd2555de0a85c3a274397f93087379caf1e"
+          ],
+          "headline": "inner tarzaned activated",
+          "source_visual": {
+            "gameplay_visible": true,
+            "complete_payoff": false,
+            "standalone_understandable": false,
+            "safe_for_general_audience": true,
+            "sustained_watchability": false,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "caption_kind": "game_hud_or_chat_only",
+            "layout_evidence": "Face camera visible in corner, game UI and chat visible, no browser or desktop elements",
+            "game_name": "League of Legends",
+            "hook_score": 1,
+            "payoff_score": 1,
+            "setup": "No clear setup or payoff visible in frames",
+            "payoff": "No clear payoff visible in frames",
+            "payoff_timestamp": 0.0,
+            "browser_chrome": false,
+            "nested_rebroadcast": false,
+            "existing_captions": false,
+            "frame_problem": "none"
+          },
+          "caption_mode": "title_only",
+          "rendered_word_count": 0,
+          "asr_used": false,
+          "primary_model": null,
+          "secondary_model": null,
+          "vision_model": "qwen3-vl-4b-q4km",
+          "transcript_distance": null,
+          "audio_rms": 0.05915588078808893,
+          "clipped_fraction": 0.0,
+          "caption_scan": {
+            "method": "original_overlays_preserved_no_generated_word_subtitles"
+          },
+          "final_visual": {
+            "evidence": "The frame at 0.00 seconds shows a top-down view of a game with a small facecam panel in the bottom right corner, a game HUD, and a stream chat overlay. The text 'inner tarzaned activated' is clearly visible at the top as a title-only banner",
+            "event_retained": true,
+            "capture_layout": "direct_game_capture_with_facecam",
+            "composition_quality": "usable",
+            "caption_quality": "readable_title_only",
+            "composition_usable": true,
+            "legible_subtitles": false,
+            "legible_title": true,
+            "browser_chrome": false,
+            "nested_rebroadcast": false
+          },
+          "final_timestamps": [
+            0.0,
+            14.925,
+            29.85
+          ],
+          "final_frame_hashes": [
+            "c0bec509a40e9e553dc2a560ec1a8ac27cf41b5f5a403a5d6da5a86ce082bea7",
+            "d66314f4548fa83cf473c673682f4736fc91b22b5ed28625ccba94bf4b31e09f",
+            "ab7ac27ddcf152eccec77e9f4e5d74987be67328c751926c698e5816a5f85d62"
+          ],
+          "decoded_full_video": true,
+          "media_sha256": "3152a92209743b84bbfb0bdbc03f3ced99ddc158d5ab3b0ef10423b803c77878",
+          "transcript_sha256": "6ce08a7eb30f16badd7e82c6fed5e0ca58dd57a9cafaf1d3b19d1ee3980863bc"
+        },
+        "checks": {
+          "clip_selection": {
+            "result": "pass",
+            "evidence": "Ranked recent Twitch clip from the permitted gaming sources; no minimum narrative score required."
+          },
+          "frame_composition": {
+            "result": "pass",
+            "evidence": "The frame at 0.00 seconds shows a top-down view of a game with a small facecam panel in the bottom right corner, a game HUD, and a stream chat overlay. The text 'inner tarzaned activated' is clearly visible at the top as a title-only banner"
+          },
+          "caption_rendering": {
+            "result": "pass",
+            "evidence": "No generated word subtitles. Original source overlays are preserved without claiming their accuracy."
+          },
+          "audio_track": {
+            "result": "pass",
+            "evidence": "Decoded full audio; RMS 0.0592, clipping fraction 0.00000. No human listening claim."
+          },
+          "gaming_context": {
+            "result": "pass",
+            "evidence": "Actual sampled gameplay and source metadata checked."
+          }
+        }
+      },
+      "review_assets": {
+        "bundle": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/agurin-3022663989-3152a9220974-review.zip"
+      }
+    }
+  ],
   "attempts": [
     {
       "clip_id": "2252489001",

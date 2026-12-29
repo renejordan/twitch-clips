@@ -3,24 +3,6 @@
   "queue": [],
   "attempts": [
     {
-      "clip_id": "3805467639",
-      "reserved_at": "2026-12-22T16:48:36Z",
-      "streamer": "papaplatte",
-      "sha256": "e7050a14aecca3888a5ac40980ae722274e526c14325124ab86f6dc5508552b5",
-      "source_sha256": "3c48b5a0da4df733bedc4a53e43591bc0f940e93281e607266d9516fd39f484f",
-      "status": "verified_public",
-      "asset_title": "tiktok14-3805467639-e7050a14aecc.mp4",
-      "video_url": "https://github.com/renejordan/twitch-clips/releases/download/tiktok14-2026-12/papaplatte-3805467639-e7050a14aecc.mp4",
-      "clip_slug": "BoldRealIguanaNononoCat-c71J4Ra1lZ0e-MLP",
-      "original_created_at": "2026-12-21T20:09:45Z",
-      "source_deadline": "2026-12-24T20:09:45Z",
-      "buffer_post_id": "6b2aa9e65f2e5db461a71a02",
-      "last_reconcile_at": "2026-12-22T17:17:28Z",
-      "tiktok_url": "https://www.tiktok.com/@ufo3103/video/7722171380850052385",
-      "sent_at": "2026-12-22T16:50:27Z",
-      "verified_at": "2026-12-22T17:17:29Z"
-    },
-    {
       "clip_id": "2252489001",
       "reserved_at": "2026-12-23T16:30:31Z",
       "streamer": "metashi12",
@@ -344,7 +326,7 @@
   ],
   "last_prepare_hour": "2026-12-27T22",
   "last_prefetch_hour": "2026-11-03T13",
-  "archived_verified_count": 249,
+  "archived_verified_count": 250,
   "used_ids": [
     "1001913153",
     "1008150185",
@@ -609,6 +591,7 @@
     "3784756528",
     "3788147556",
     "3803975482",
+    "3805467639",
     "3832100136",
     "3835744608",
     "3848447097",

@@ -304,26 +304,27 @@
     }
   ],
   "last_production": {
-    "at": "2026-12-27T22:57:01Z",
+    "at": "2026-12-29T17:34:56Z",
     "result": "ready",
     "counts": {
       "listing_requested": 100,
       "listing_ok": 100,
-      "listing_duration_prefilter": 48,
-      "listing_age_prefilter": 823,
-      "discovered": 727,
-      "metadata_requested": 721,
-      "gaming_category_not_verified": 564,
-      "qualified_metadata": 139,
-      "title_too_short": 18,
-      "download_attempted": 1,
-      "render_attempted": 1,
+      "listing_duration_prefilter": 71,
+      "listing_age_prefilter": 698,
+      "discovered": 904,
+      "metadata_requested": 902,
+      "gaming_category_not_verified": 686,
+      "qualified_metadata": 196,
+      "title_too_short": 20,
+      "download_attempted": 2,
+      "render_attempted": 2,
+      "qa_visual_gameplay_visible": 1,
       "render_ok": 1
     },
     "candidate": {
-      "clip_id": "145023866",
-      "clip_slug": "InspiringHardPeppermintDatBoi-JKxz0uJ_jqwidlEq",
-      "streamer": "noway4u_sir"
+      "clip_id": "3022663989",
+      "clip_slug": "SeductiveTubularCaterpillarNomNom-6mMm7w0mh7dc-s72",
+      "streamer": "agurin"
     }
   },
   "prepare_scans": {
@@ -471,7 +472,7 @@
       "reason": "unsupported_title_glyph"
     }
   ],
-  "last_prepare_hour": "2026-12-27T22",
+  "last_prepare_hour": "2026-12-29T17",
   "last_prefetch_hour": "2026-11-03T13",
   "archived_verified_count": 250,
   "used_ids": [
